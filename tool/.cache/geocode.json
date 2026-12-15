@@ -1,0 +1,312 @@
+{
+ "Blågårds Plads 5, 2200, Denmark": [
+  55.686091,
+  12.55677
+ ],
+ "Lyrskovgade 4, 1758, Denmark": [
+  55.667827,
+  12.543715
+ ],
+ "Rentemestervej 76, 2400, Denmark": [
+  55.708412,
+  12.522916
+ ],
+ "Remisevej 14, 2300, Denmark": [
+  55.648722,
+  12.595484
+ ],
+ "Kirsebærhaven 23, 2500, Denmark": [
+  55.649231,
+  12.503313
+ ],
+ "Skolesiden 4, 2700, Denmark": [
+  55.719113,
+  12.484316
+ ],
+ "Jagtvej 227, 2100, Denmark": [
+  55.709166,
+  12.576495
+ ],
+ "Rodosvej 4, 2300, Denmark": [
+  55.650349,
+  12.613151
+ ],
+ "Arne Jacobsens Allé 19, 2300, Denmark": [
+  55.631286,
+  12.580964
+ ],
+ "Jernbane Allé 38, 2720, Denmark": [
+  55.686522,
+  12.491309
+ ],
+ "Wagnersvej 19, 2450, Denmark": [
+  55.646783,
+  12.529608
+ ],
+ "Annexstræde 2, 2500, Denmark": [
+  55.665343,
+  12.513107
+ ],
+ "Nørrebrogade 208, 2200, Denmark": [
+  55.699199,
+  12.542721
+ ],
+ "Njalsgade 15, 2300, Denmark": [
+  55.666467,
+  12.579376
+ ],
+ "Krabbesholmvej 3, 2700, Denmark": [
+  55.704141,
+  12.499259
+ ],
+ "Dag Hammarskjölds Allé 19, 2100, Denmark": [
+  55.694573,
+  12.581745
+ ],
+ "Krystalgade 15, 1172, Denmark": [
+  55.680876,
+  12.573653
+ ],
+ "Ludvig Feilbergs Vej 7, 8230, Denmark": [
+  56.15642,
+  10.162587
+ ],
+ "Smedebroen 21D, 8380, Denmark": [
+  56.252848,
+  10.147594
+ ],
+ "Koltvej 19, 8361, Denmark": [
+  56.10659,
+  10.095978
+ ],
+ "Virupvej 75, 8530, Denmark": [
+  56.243192,
+  10.272163
+ ],
+ "Karen Blixens Boulevard 23, 8220, Denmark": [
+  56.159721,
+  10.134661
+ ],
+ "Bystævnet 4B, 8520, Denmark": [
+  56.234347,
+  10.228018
+ ],
+ "Næshøjvej 2D, 8462, Denmark": [
+  56.14541,
+  9.998096
+ ],
+ "Hack Kampmanns Plads 2, 8000, Denmark": [
+  56.153436,
+  10.213776
+ ],
+ "Fortebakken 1, 8240, Denmark": [
+  56.193697,
+  10.223497
+ ],
+ "Oddervej 74, 8270, Denmark": [
+  56.114174,
+  10.207649
+ ],
+ "Kærgårdsvej 4, 8355, Denmark": [
+  56.042147,
+  10.084158
+ ],
+ "Kirkebakken 41, 8330, Denmark": [
+  56.060369,
+  10.215845
+ ],
+ "Skanderborgvej 170, 8260, Denmark": [
+  56.130549,
+  10.16473
+ ],
+ "Risingsvej 122, 5240, Denmark": [
+  55.406948,
+  10.438174
+ ],
+ "Rugvang 40, 5210, Denmark": [
+  55.410081,
+  10.336398
+ ],
+ "Dalumvej 95, 5250, Denmark": [
+  55.365684,
+  10.373514
+ ],
+ "Højbyvej 66, 5260, Denmark": [
+  55.332036,
+  10.441429
+ ],
+ "Præstevej 12, 5210, Denmark": [
+  55.421492,
+  10.266588
+ ],
+ "St Algade 4, 9240, Denmark": [
+  56.98208,
+  9.636447
+ ],
+ "Brorsonsvej 3B, 9310, Denmark": [
+  57.108752,
+  10.022243
+ ],
+ "Rendsburggade 2, 9000, Denmark": [
+  57.047249,
+  9.92764
+ ],
+ "Godthåbsvej 14B, 9230, Denmark": [
+  56.972732,
+  9.851241
+ ],
+ "Torvet 5, 9400, Denmark": [
+  57.058963,
+  9.92316
+ ],
+ "Gammel Viborgvej 19, 9230, Denmark": [
+  56.971328,
+  9.852599
+ ],
+ "Sebbersundvej 2A, 9220, Denmark": [
+  57.027712,
+  10.000404
+ ],
+ "Østergade 2A, 9370, Denmark": [
+  56.995022,
+  10.309269
+ ],
+ "Stationsvej 5, 9280, Denmark": [
+  57.001605,
+  10.101583
+ ],
+ "Bredgade 4, 8870, Denmark": [
+  56.391728,
+  9.894151
+ ],
+ "Udbyhøjvej 81, 8930, Denmark": [
+  56.471793,
+  10.065798
+ ],
+ "Stemannsgade 2, 8900, Denmark": [
+  56.460458,
+  10.040943
+ ],
+ "Kristrupvej 68, 8960, Denmark": [
+  56.446876,
+  10.056616
+ ],
+ "Slotssøvejen 4, 6000, Denmark": [
+  55.491429,
+  9.480164
+ ],
+ "Willy Sørensens Plads 1, 7100, Denmark": [
+  55.706408,
+  9.520069
+ ],
+ "Ågade 6, 7080, Denmark": [
+  55.643393,
+  9.65423
+ ],
+ "Algade 31, 4000, Denmark": [
+  55.641162,
+  12.086088
+ ],
+ "Dronning Margrethes Vej 14, 4000, Denmark": [
+  55.642194,
+  12.088408
+ ],
+ "Søndergade 11, 4130, Denmark": [
+  55.548202,
+  12.024601
+ ],
+ "Bygaden 19, 4040, Denmark": [
+  55.752961,
+  12.10422
+ ],
+ "Markedspladsen 2, 7490, Denmark": [
+  56.26563,
+  8.797786
+ ],
+ "Sunds Hovedgade 50, 7451, Denmark": [
+  56.204113,
+  9.016555
+ ],
+ "Kirkegade 7, 7480, Denmark": [
+  56.198064,
+  8.766312
+ ],
+ "Solbakken 30, 6933, Denmark": [
+  56.027693,
+  8.852683
+ ],
+ "Frølundvej 39, 7400, Denmark": [
+  56.138149,
+  9.06442
+ ],
+ "Østergade 8, 7400, Denmark": [
+  56.135943,
+  8.977131
+ ],
+ "Kvægtorvet 4, 4700, Denmark": [
+  55.233153,
+  11.760461
+ ],
+ "Grønnegade 10, 4700, Denmark": [
+  55.12317,
+  12.042537
+ ],
+ "Prinsessegade 27, 7000, Denmark": [
+  55.566859,
+  9.757885
+ ],
+ "Realskolevej 12, 8850, Denmark": [
+  56.376853,
+  9.656438
+ ],
+ "Parkvej 2, 4140, Denmark": [
+  55.50022,
+  11.980481
+ ],
+ "Billesborgvej 1B, 4681, Denmark": [
+  55.41635,
+  12.143411
+ ],
+ "Kirkestræde 18, 4600, Denmark": [
+  55.457828,
+  12.182218
+ ],
+ "Allegade 2, 3000, Denmark": [
+  56.037929,
+  12.614778
+ ],
+ "Kløvermarken 12, 3060, Denmark": [
+  55.995133,
+  12.546855
+ ],
+ "Christiansgade 1, 3400, Denmark": [
+  55.927741,
+  12.297742
+ ],
+ "Svinget 1, 5700, Denmark": [
+  55.061646,
+  10.602843
+ ],
+ "Åbyvejen 43, 5881, Denmark": [
+  55.097253,
+  10.694584
+ ],
+ "Jemtelandsgade 3, 2300, Denmark": [
+  55.665204,
+  12.603936
+ ],
+ "Kirketorvet 6B, 8310, Denmark": [
+  56.090815,
+  10.135891
+ ],
+ "Østre Stationsvej 15, 5000, Denmark": [
+  55.401194,
+  10.388347
+ ],
+ "J Chr Juliussens Vej 10, 8700, Denmark": null,
+ "Niels Wongesvej 8, 8740, Denmark": null,
+ "Hovedgaden 16C, 3320, Denmark": [
+  55.909022,
+  12.148874
+ ]
+}

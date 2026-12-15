@@ -1,0 +1,48 @@
+# Once a day: fetch upcoming children's events from the public libraries
+# and SMK, and publish them in docs/ (served by GitHub Pages).
+name: Daily event import
+
+on:
+  schedule:
+    - cron: '15 3 * * *' # 03:15 UTC, before Danish mornings
+  workflow_dispatch: # "Run workflow" button for a manual run
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      EVENTS_OUT: docs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+      - name: Library events
+        run: dart run tool/import_library_events.dart
+      - name: Venue events
+        run: dart run tool/import_venue_events.dart
+      - name: Check the files before publishing
+        run: |
+          for f in docs/dk_events.json docs/dk_venue_events.json; do
+            python3 -c "import json,sys; d=json.load(open('$f')); assert isinstance(d['events'], list); print('$f', len(d['events']), 'events')"
+          done
+          # A source that is down gives 0 events: don't replace good data
+          # with an empty file.
+          python3 -c "import json; assert len(json.load(open('docs/dk_events.json'))['events']) > 50, 'too few library events'"
+      - name: Publish
+        run: |
+          git config user.name "event-import-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs tool/.cache/geocode.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Daily event import $(date -u +%F)"
+            git push
+          fi
