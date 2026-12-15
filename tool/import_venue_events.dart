@@ -62,7 +62,7 @@ Future<String> _get(Uri uri) async {
       ..connectionTimeout = const Duration(seconds: 40);
     try {
       // A server that stops answering mustn't hang the daily job.
-      const limit = Duration(seconds: 40);
+      const limit = Duration(seconds: 90);
       final req = await client.getUrl(uri).timeout(limit);
       final res = await req.close().timeout(limit);
       final body = await res.transform(utf8.decoder).join().timeout(limit);
@@ -613,10 +613,12 @@ Future<void> main() async {
   final failed = <String>[];
   final file = File('$_outDir/dk_venue_events.json');
   // Yesterday's events, to fall back on for a source that is down today.
-  final previous = file.existsSync()
-      ? ((jsonDecode(file.readAsStringSync()) as Map)['events'] as List)
-            .cast<Map<String, dynamic>>()
-      : <Map<String, dynamic>>[];
+  final last = file.existsSync()
+      ? jsonDecode(file.readAsStringSync()) as Map
+      : const {};
+  final previous = (last['events'] as List? ?? []).cast<Map<String, dynamic>>();
+  // The day each source last worked.
+  final lastOk = {...(last['last_ok'] as Map? ?? {})}.cast<String, String>();
   for (final (name, source, load) in [
     ('SMK', 'smk.dk', _smkEvents),
     ('KB', 'kb.dk', _kbEvents),
@@ -626,9 +628,17 @@ Future<void> main() async {
   ]) {
     try {
       events.addAll(await load(now));
+      lastOk[source] = _day(now);
     } catch (e) {
       stderr.writeln('$name failed: $e');
-      failed.add(name);
+      // A site having a bad day is only a warning; down for three days
+      // running, it needs a look.
+      final since = DateTime.tryParse(lastOk[source] ?? '');
+      if (since == null || now.difference(since).inDays >= 3) {
+        failed.add(name);
+      } else {
+        stdout.writeln('::warning::$name did not answer today');
+      }
       final today = _day(now);
       final kept = [
         for (final e in previous)
@@ -650,13 +660,14 @@ Future<void> main() async {
             'Venue calendars (SMK, Det Kgl. Bibliotek, Nationalmuseet, '
             'Statens Naturhistoriske Museum, Den Gamle By)',
         'imported': now.toUtc().toIso8601String(),
+        'last_ok': lastOk,
         'events': events,
       }),
     );
   stdout.writeln('Wrote ${events.length} venue events');
   // A broken source shows as a failed job run, so it gets noticed and fixed.
   if (failed.isNotEmpty) {
-    stderr.writeln('Failed sources: ${failed.join(', ')}');
+    stderr.writeln('Not working for 3 days or more: ${failed.join(', ')}');
     exitCode = 1;
   }
 }

@@ -1,6 +1,13 @@
 {
  "source": "Venue calendars (SMK, Det Kgl. Bibliotek, Nationalmuseet, Statens Naturhistoriske Museum, Den Gamle By)",
- "imported": "2026-12-15T22:08:00.500254Z",
+ "imported": "2026-12-15T22:11:46.949866Z",
+ "last_ok": {
+  "smk.dk": "2026-12-15",
+  "kb.dk": "2026-12-15",
+  "nationalmuseet.dk": "2026-12-15",
+  "snm.dk": "2026-12-15",
+  "dengamleby.dk": "2026-12-15"
+ },
  "events": [
   {
    "id": "kb:den-hemmelige-have-paa-magtens-oe",
