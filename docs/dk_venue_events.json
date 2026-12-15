@@ -1,11 +1,11 @@
 {
  "source": "Venue calendars (SMK, Det Kgl. Bibliotek, Nationalmuseet, Statens Naturhistoriske Museum, Den Gamle By)",
- "imported": "2026-12-15T21:47:05.672373Z",
+ "imported": "2026-12-15T22:06:22.153413Z",
  "events": [
   {
    "id": "kb:den-hemmelige-have-paa-magtens-oe",
    "title": "Den hemmelige have på magtens ø",
-   "description": "",
+   "description": "Hent en æske med opgavekort i butikken i Den Sorte Diamant, og gå på opdagelse i Bibliotekshaven: fugle, statuer og havens historie. Gratis, for børn på 5-11 år og deres voksne.",
    "url": "https://www.kb.dk/arrangementer/den-hemmelige-have-paa-magtens-oe",
    "start": "2022-03-04T00:00:00+01:00",
    "end": "2030-03-04T23:59:00+01:00",
@@ -15,12 +15,15 @@
    "city": "copenhagen",
    "source": "kb.dk",
    "lat": 55.67318,
-   "lon": 12.58244
+   "lon": 12.58244,
+   "min_age": 5,
+   "max_age": 11,
+   "price": 0
   },
   {
    "id": "kb:skatte-ekspeditionen-i-udstillingen-skatte",
    "title": "Skatte Ekspeditionen i udstillingen SKATTE",
-   "description": "",
+   "description": "Lån skattekiste, lommelygte og ekspeditionskort i butikken, og løs opgaver sammen i udstillingen SKATTE. Gratis, for børn på 6-11 år og deres voksne.",
    "url": "https://www.kb.dk/arrangementer/skatte-ekspeditionen-i-udstillingen-skatte",
    "start": "2022-03-04T00:00:00+01:00",
    "end": "2030-03-04T23:59:00+01:00",
@@ -30,12 +33,15 @@
    "city": "copenhagen",
    "source": "kb.dk",
    "lat": 55.67318,
-   "lon": 12.58244
+   "lon": 12.58244,
+   "min_age": 6,
+   "max_age": 11,
+   "price": 0
   },
   {
    "id": "kb:den-store-diamantjagt",
    "title": "Den Store Diamantjagt",
-   "description": "",
+   "description": "En skattejagt rundt i bibliotekets bygninger med kort, kompas og lommelygte. Hent tasken i butikken i Den Sorte Diamant og gå i gang, når det passer jer. Gratis, for børn på 6-12 år og deres voksne.",
    "url": "https://www.kb.dk/arrangementer/den-store-diamantjagt",
    "start": "2022-03-04T00:00:00+01:00",
    "end": "2030-03-04T23:59:00+01:00",
@@ -45,12 +51,15 @@
    "city": "copenhagen",
    "source": "kb.dk",
    "lat": 55.67318,
-   "lon": 12.58244
+   "lon": 12.58244,
+   "min_age": 6,
+   "max_age": 12,
+   "price": 0
   },
   {
    "id": "kb:nattens-magi",
    "title": "Nattens Magi",
-   "description": "",
+   "description": "En fortælletur gennem Den Sorte Diamant, hvor I møder kendte historiske personer på en skæg måde. Hent materialet i butikken og gå på egen hånd. Gratis, bedst for børn på 5-10 år.",
    "url": "https://www.kb.dk/arrangementer/nattens-magi",
    "start": "2026-09-14T00:00:00+02:00",
    "end": "2030-09-14T23:59:00+02:00",
@@ -60,12 +69,15 @@
    "city": "copenhagen",
    "source": "kb.dk",
    "lat": 55.67318,
-   "lon": 12.58244
+   "lon": 12.58244,
+   "min_age": 5,
+   "max_age": 10,
+   "price": 0
   },
   {
    "id": "dgb:nisseloftet",
    "title": "Nisseloftet",
-   "description": "",
+   "description": "Et kort nisseeventyr på et loft, hvor børn lærer at liste og hviske som nisser. Book et tidsrum på 25 minutter; 10 kr. pr. barn med én voksen. For børn til og med 1. klasse. Entré til Den Gamle By købes for sig.",
    "url": "https://www.dengamleby.dk/planlaeg-besog/program/nisseloftet/",
    "start": "2026-11-14T00:00:00+01:00",
    "end": "2026-12-31T23:59:00+01:00",
@@ -75,12 +87,15 @@
    "city": "aarhus",
    "source": "dengamleby.dk",
    "lat": 56.15886,
-   "lon": 10.19217
+   "lon": 10.19217,
+   "min_age": 2,
+   "max_age": 7,
+   "price": 10
   },
   {
    "id": "dgb:bag-om-arets-dr-julekalender",
    "title": "Bag om årets DR-julekalender",
-   "description": "",
+   "description": "Følg en rute gennem byen forbi steder, kostumer og rekvisitter fra årets julekalender på DR. Med i entréen; børn under 18 år går gratis ind.",
    "url": "https://www.dengamleby.dk/planlaeg-besog/program/bag-om-arets-dr-julekalender/",
    "start": "2026-11-14T00:00:00+01:00",
    "end": "2026-12-31T23:59:00+01:00",
@@ -90,12 +105,13 @@
    "city": "aarhus",
    "source": "dengamleby.dk",
    "lat": 56.15886,
-   "lon": 10.19217
+   "lon": 10.19217,
+   "kids_free": true
   },
   {
    "id": "dgb:jul-i-den-gamle-by",
    "title": "Jul i Den Gamle By",
-   "description": "",
+   "description": "Juletraditioner fra 400 år i pyntede gader, butikker og hjem, med nisser, juletræ og julemad. Åbent alle dage i julen. Børn under 18 år går gratis ind; hverdage er roligst.",
    "url": "https://www.dengamleby.dk/planlaeg-besog/program/jul-i-den-gamle-by/",
    "start": "2026-11-14T00:00:00+01:00",
    "end": "2026-12-31T23:59:00+01:00",
@@ -105,12 +121,13 @@
    "city": "aarhus",
    "source": "dengamleby.dk",
    "lat": 56.15886,
-   "lon": 10.19217
+   "lon": 10.19217,
+   "kids_free": true
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2026-12-15",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2026-12-15T10:00:00+01:00",
    "end": "2026-12-15T17:00:00+01:00",
@@ -120,12 +137,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:ced2272c-c06c-406b-96e4-31064b19b643:2026-12-15",
    "title": "Mysterier og magi - hemmeligheder på museet",
-   "description": "",
+   "description": "Et mysteriespil for familien: find spor rundt på museet og opklar, hvem der har rodet i samlingerne. Ca. en time. Spillet koster 100 kr. i billetsalget. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/mysterier-og-magi-hemmeligheder-paa-museet",
    "start": "2026-12-15T10:00:00+01:00",
    "end": "2026-12-15T17:00:00+01:00",
@@ -135,12 +155,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "price": 100
   },
   {
    "id": "dgb:bamsejul:2026-12-16",
    "title": "Bamsejul",
-   "description": "",
+   "description": "Tag barnet og en bamse med på en tur rundt i byen efter julestemning, med risengrød til sidst. Start mellem kl. 14 og 15, ca. en time. 89 kr. pr. person; begrænsede pladser.",
    "url": "https://www.dengamleby.dk/planlaeg-besog/program/bamsejul/",
    "start": "2026-12-16T00:00:00+01:00",
    "end": "2026-12-16T23:59:00+01:00",
@@ -150,12 +173,13 @@
    "city": "aarhus",
    "source": "dengamleby.dk",
    "lat": 56.15886,
-   "lon": 10.19217
+   "lon": 10.19217,
+   "price": 89
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2026-12-16",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2026-12-16T10:00:00+01:00",
    "end": "2026-12-16T17:00:00+01:00",
@@ -165,12 +189,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:ced2272c-c06c-406b-96e4-31064b19b643:2026-12-16",
    "title": "Mysterier og magi - hemmeligheder på museet",
-   "description": "",
+   "description": "Et mysteriespil for familien: find spor rundt på museet og opklar, hvem der har rodet i samlingerne. Ca. en time. Spillet koster 100 kr. i billetsalget. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/mysterier-og-magi-hemmeligheder-paa-museet",
    "start": "2026-12-16T10:00:00+01:00",
    "end": "2026-12-16T17:00:00+01:00",
@@ -180,12 +207,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "price": 100
   },
   {
    "id": "dgb:bamsejul:2026-12-17",
    "title": "Bamsejul",
-   "description": "",
+   "description": "Tag barnet og en bamse med på en tur rundt i byen efter julestemning, med risengrød til sidst. Start mellem kl. 14 og 15, ca. en time. 89 kr. pr. person; begrænsede pladser.",
    "url": "https://www.dengamleby.dk/planlaeg-besog/program/bamsejul/",
    "start": "2026-12-17T00:00:00+01:00",
    "end": "2026-12-17T23:59:00+01:00",
@@ -195,12 +225,13 @@
    "city": "aarhus",
    "source": "dengamleby.dk",
    "lat": 56.15886,
-   "lon": 10.19217
+   "lon": 10.19217,
+   "price": 89
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2026-12-17",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2026-12-17T10:00:00+01:00",
    "end": "2026-12-17T17:00:00+01:00",
@@ -210,12 +241,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:ced2272c-c06c-406b-96e4-31064b19b643:2026-12-17",
    "title": "Mysterier og magi - hemmeligheder på museet",
-   "description": "",
+   "description": "Et mysteriespil for familien: find spor rundt på museet og opklar, hvem der har rodet i samlingerne. Ca. en time. Spillet koster 100 kr. i billetsalget. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/mysterier-og-magi-hemmeligheder-paa-museet",
    "start": "2026-12-17T10:00:00+01:00",
    "end": "2026-12-17T17:00:00+01:00",
@@ -225,12 +259,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "price": 100
   },
   {
    "id": "dgb:aftenjul:2026-12-18",
    "title": "Aftenjul",
-   "description": "",
+   "description": "Den Gamle By om aftenen kl. 18-21 med juletræer, lys i vinduerne og mørke gader. Kræver sin egen billet; børn under 18 år er gratis, men skal også have en.",
    "url": "https://www.dengamleby.dk/planlaeg-besog/program/aftenjul/",
    "start": "2026-12-18T00:00:00+01:00",
    "end": "2026-12-18T23:59:00+01:00",
@@ -240,12 +277,13 @@
    "city": "aarhus",
    "source": "dengamleby.dk",
    "lat": 56.15886,
-   "lon": 10.19217
+   "lon": 10.19217,
+   "kids_free": true
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2026-12-18",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2026-12-18T10:00:00+01:00",
    "end": "2026-12-18T17:00:00+01:00",
@@ -255,12 +293,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:ced2272c-c06c-406b-96e4-31064b19b643:2026-12-18",
    "title": "Mysterier og magi - hemmeligheder på museet",
-   "description": "",
+   "description": "Et mysteriespil for familien: find spor rundt på museet og opklar, hvem der har rodet i samlingerne. Ca. en time. Spillet koster 100 kr. i billetsalget. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/mysterier-og-magi-hemmeligheder-paa-museet",
    "start": "2026-12-18T10:00:00+01:00",
    "end": "2026-12-18T17:00:00+01:00",
@@ -270,12 +311,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "price": 100
   },
   {
    "id": "dgb:aftenjul:2026-12-19",
    "title": "Aftenjul",
-   "description": "",
+   "description": "Den Gamle By om aftenen kl. 18-21 med juletræer, lys i vinduerne og mørke gader. Kræver sin egen billet; børn under 18 år er gratis, men skal også have en.",
    "url": "https://www.dengamleby.dk/planlaeg-besog/program/aftenjul/",
    "start": "2026-12-19T00:00:00+01:00",
    "end": "2026-12-19T23:59:00+01:00",
@@ -285,7 +329,8 @@
    "city": "aarhus",
    "source": "dengamleby.dk",
    "lat": 56.15886,
-   "lon": 10.19217
+   "lon": 10.19217,
+   "kids_free": true
   },
   {
    "id": "smk:76759:2026-12-19",
@@ -306,7 +351,7 @@
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2026-12-19",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2026-12-19T10:00:00+01:00",
    "end": "2026-12-19T17:00:00+01:00",
@@ -316,12 +361,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:ced2272c-c06c-406b-96e4-31064b19b643:2026-12-19",
    "title": "Mysterier og magi - hemmeligheder på museet",
-   "description": "",
+   "description": "Et mysteriespil for familien: find spor rundt på museet og opklar, hvem der har rodet i samlingerne. Ca. en time. Spillet koster 100 kr. i billetsalget. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/mysterier-og-magi-hemmeligheder-paa-museet",
    "start": "2026-12-19T10:00:00+01:00",
    "end": "2026-12-19T17:00:00+01:00",
@@ -331,12 +379,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "price": 100
   },
   {
    "id": "natmus:ced2272c-c06c-406b-96e4-31064b19b643:2026-12-20",
    "title": "Mysterier og magi - hemmeligheder på museet",
-   "description": "",
+   "description": "Et mysteriespil for familien: find spor rundt på museet og opklar, hvem der har rodet i samlingerne. Ca. en time. Spillet koster 100 kr. i billetsalget. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/mysterier-og-magi-hemmeligheder-paa-museet",
    "start": "2026-12-20T10:00:00+01:00",
    "end": "2026-12-20T17:00:00+01:00",
@@ -346,7 +397,10 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "price": 100
   },
   {
    "id": "smk:76759:2026-12-20",
@@ -367,7 +421,7 @@
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2026-12-20",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2026-12-20T10:00:00+01:00",
    "end": "2026-12-20T17:00:00+01:00",
@@ -377,12 +431,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2026-12-22",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2026-12-22T10:00:00+01:00",
    "end": "2026-12-22T17:00:00+01:00",
@@ -392,12 +449,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:ced2272c-c06c-406b-96e4-31064b19b643:2026-12-22",
    "title": "Mysterier og magi - hemmeligheder på museet",
-   "description": "",
+   "description": "Et mysteriespil for familien: find spor rundt på museet og opklar, hvem der har rodet i samlingerne. Ca. en time. Spillet koster 100 kr. i billetsalget. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/mysterier-og-magi-hemmeligheder-paa-museet",
    "start": "2026-12-22T10:00:00+01:00",
    "end": "2026-12-22T17:00:00+01:00",
@@ -407,12 +467,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "price": 100
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2026-12-23",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2026-12-23T10:00:00+01:00",
    "end": "2026-12-23T17:00:00+01:00",
@@ -422,12 +485,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:ced2272c-c06c-406b-96e4-31064b19b643:2026-12-23",
    "title": "Mysterier og magi - hemmeligheder på museet",
-   "description": "",
+   "description": "Et mysteriespil for familien: find spor rundt på museet og opklar, hvem der har rodet i samlingerne. Ca. en time. Spillet koster 100 kr. i billetsalget. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/mysterier-og-magi-hemmeligheder-paa-museet",
    "start": "2026-12-23T10:00:00+01:00",
    "end": "2026-12-23T17:00:00+01:00",
@@ -437,7 +503,10 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "price": 100
   },
   {
    "id": "smk:76923:2026-12-26",
@@ -458,7 +527,7 @@
   {
    "id": "natmus:ced2272c-c06c-406b-96e4-31064b19b643:2026-12-26",
    "title": "Mysterier og magi - hemmeligheder på museet",
-   "description": "",
+   "description": "Et mysteriespil for familien: find spor rundt på museet og opklar, hvem der har rodet i samlingerne. Ca. en time. Spillet koster 100 kr. i billetsalget. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/mysterier-og-magi-hemmeligheder-paa-museet",
    "start": "2026-12-26T10:00:00+01:00",
    "end": "2026-12-26T17:00:00+01:00",
@@ -468,12 +537,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "price": 100
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2026-12-26",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2026-12-26T10:00:00+01:00",
    "end": "2026-12-26T17:00:00+01:00",
@@ -483,12 +555,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:ced2272c-c06c-406b-96e4-31064b19b643:2026-12-27",
    "title": "Mysterier og magi - hemmeligheder på museet",
-   "description": "",
+   "description": "Et mysteriespil for familien: find spor rundt på museet og opklar, hvem der har rodet i samlingerne. Ca. en time. Spillet koster 100 kr. i billetsalget. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/mysterier-og-magi-hemmeligheder-paa-museet",
    "start": "2026-12-27T10:00:00+01:00",
    "end": "2026-12-27T17:00:00+01:00",
@@ -498,12 +573,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "price": 100
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2026-12-27",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2026-12-27T10:00:00+01:00",
    "end": "2026-12-27T17:00:00+01:00",
@@ -513,7 +591,10 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "smk:76923:2026-12-27",
@@ -534,7 +615,7 @@
   {
    "id": "natmus:ced2272c-c06c-406b-96e4-31064b19b643:2026-12-29",
    "title": "Mysterier og magi - hemmeligheder på museet",
-   "description": "",
+   "description": "Et mysteriespil for familien: find spor rundt på museet og opklar, hvem der har rodet i samlingerne. Ca. en time. Spillet koster 100 kr. i billetsalget. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/mysterier-og-magi-hemmeligheder-paa-museet",
    "start": "2026-12-29T10:00:00+01:00",
    "end": "2026-12-29T17:00:00+01:00",
@@ -544,12 +625,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "price": 100
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2026-12-29",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2026-12-29T10:00:00+01:00",
    "end": "2026-12-29T17:00:00+01:00",
@@ -559,7 +643,10 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "smk:76923:2026-12-29",
@@ -580,7 +667,7 @@
   {
    "id": "natmus:ced2272c-c06c-406b-96e4-31064b19b643:2026-12-30",
    "title": "Mysterier og magi - hemmeligheder på museet",
-   "description": "",
+   "description": "Et mysteriespil for familien: find spor rundt på museet og opklar, hvem der har rodet i samlingerne. Ca. en time. Spillet koster 100 kr. i billetsalget. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/mysterier-og-magi-hemmeligheder-paa-museet",
    "start": "2026-12-30T10:00:00+01:00",
    "end": "2026-12-30T17:00:00+01:00",
@@ -590,7 +677,10 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "price": 100
   },
   {
    "id": "smk:76923:2026-12-30",
@@ -611,7 +701,7 @@
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2026-12-30",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2026-12-30T10:00:00+01:00",
    "end": "2026-12-30T17:00:00+01:00",
@@ -621,12 +711,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-01",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2027-01-01T10:00:00+01:00",
    "end": "2027-01-01T17:00:00+01:00",
@@ -636,12 +729,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-02",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2027-01-02T10:00:00+01:00",
    "end": "2027-01-02T17:00:00+01:00",
@@ -651,12 +747,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:3ec4f78f-7f8c-4485-88fe-ec4ed119fa3a:2027-01-02",
    "title": "Vølvens Magiske Rejse",
-   "description": "",
+   "description": "Familierundvisning om en pige fra vikingetiden, der bliver spåkvinde. En time, lørdag og søndag; book på forhånd. 50 kr. pr. barn med én gratis voksen. For børn på 5-11 år.",
    "url": "https://nationalmuseet.dk/begivenheder/voelvens-magiske-rejse",
    "start": "2027-01-02T10:00:00+01:00",
    "end": "2027-01-02T17:00:00+01:00",
@@ -666,12 +765,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 5,
+   "max_age": 11,
+   "price": 50
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-03",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2027-01-03T10:00:00+01:00",
    "end": "2027-01-03T17:00:00+01:00",
@@ -681,12 +783,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:3ec4f78f-7f8c-4485-88fe-ec4ed119fa3a:2027-01-03",
    "title": "Vølvens Magiske Rejse",
-   "description": "",
+   "description": "Familierundvisning om en pige fra vikingetiden, der bliver spåkvinde. En time, lørdag og søndag; book på forhånd. 50 kr. pr. barn med én gratis voksen. For børn på 5-11 år.",
    "url": "https://nationalmuseet.dk/begivenheder/voelvens-magiske-rejse",
    "start": "2027-01-03T10:00:00+01:00",
    "end": "2027-01-03T17:00:00+01:00",
@@ -696,7 +801,10 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 5,
+   "max_age": 11,
+   "price": 50
   },
   {
    "id": "smk:77018:2027-01-03",
@@ -717,7 +825,7 @@
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-05",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2027-01-05T10:00:00+01:00",
    "end": "2027-01-05T17:00:00+01:00",
@@ -727,12 +835,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-06",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2027-01-06T10:00:00+01:00",
    "end": "2027-01-06T17:00:00+01:00",
@@ -742,12 +853,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-07",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2027-01-07T10:00:00+01:00",
    "end": "2027-01-07T17:00:00+01:00",
@@ -757,12 +871,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-08",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2027-01-08T10:00:00+01:00",
    "end": "2027-01-08T17:00:00+01:00",
@@ -772,12 +889,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-09",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2027-01-09T10:00:00+01:00",
    "end": "2027-01-09T17:00:00+01:00",
@@ -787,12 +907,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:3ec4f78f-7f8c-4485-88fe-ec4ed119fa3a:2027-01-09",
    "title": "Vølvens Magiske Rejse",
-   "description": "",
+   "description": "Familierundvisning om en pige fra vikingetiden, der bliver spåkvinde. En time, lørdag og søndag; book på forhånd. 50 kr. pr. barn med én gratis voksen. For børn på 5-11 år.",
    "url": "https://nationalmuseet.dk/begivenheder/voelvens-magiske-rejse",
    "start": "2027-01-09T10:00:00+01:00",
    "end": "2027-01-09T17:00:00+01:00",
@@ -802,7 +925,10 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 5,
+   "max_age": 11,
+   "price": 50
   },
   {
    "id": "smk:77018:2027-01-09",
@@ -823,7 +949,7 @@
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-10",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2027-01-10T10:00:00+01:00",
    "end": "2027-01-10T17:00:00+01:00",
@@ -833,12 +959,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:3ec4f78f-7f8c-4485-88fe-ec4ed119fa3a:2027-01-10",
    "title": "Vølvens Magiske Rejse",
-   "description": "",
+   "description": "Familierundvisning om en pige fra vikingetiden, der bliver spåkvinde. En time, lørdag og søndag; book på forhånd. 50 kr. pr. barn med én gratis voksen. For børn på 5-11 år.",
    "url": "https://nationalmuseet.dk/begivenheder/voelvens-magiske-rejse",
    "start": "2027-01-10T10:00:00+01:00",
    "end": "2027-01-10T17:00:00+01:00",
@@ -848,7 +977,10 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 5,
+   "max_age": 11,
+   "price": 50
   },
   {
    "id": "smk:77018:2027-01-10",
@@ -869,7 +1001,7 @@
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-12",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2027-01-12T10:00:00+01:00",
    "end": "2027-01-12T17:00:00+01:00",
@@ -879,12 +1011,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-13",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2027-01-13T10:00:00+01:00",
    "end": "2027-01-13T17:00:00+01:00",
@@ -894,12 +1029,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-14",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2027-01-14T10:00:00+01:00",
    "end": "2027-01-14T17:00:00+01:00",
@@ -909,12 +1047,15 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-15",
    "title": "Nøglen til det ukendte",
-   "description": "",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
    "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
    "start": "2027-01-15T10:00:00+01:00",
    "end": "2027-01-15T17:00:00+01:00",
@@ -924,7 +1065,10 @@
    "city": "copenhagen",
    "source": "nationalmuseet.dk",
    "lat": 55.67467,
-   "lon": 12.57476
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true
   },
   {
    "id": "smk:77018:2027-01-16",
@@ -977,7 +1121,7 @@
   {
    "id": "kb:boernenes-bibliotek-lav-dit-eget-flyvespil",
    "title": "Børnenes Bibliotek: Lav dit eget flyvespil",
-   "description": "",
+   "description": "Kreativt værksted i Børnenes Bibliotek på 2. sal i Den Sorte Diamant: lav dit eget flyvespil. Der er også børnebøger, spil og udklædning. Søndag kl. 10-16, gratis, for børn på 4-11 år og deres voksne.",
    "url": "https://www.kb.dk/arrangementer/boernenes-bibliotek-lav-dit-eget-flyvespil",
    "start": "2027-01-24T10:00:00+01:00",
    "end": "2027-01-24T16:00:00+01:00",
@@ -987,7 +1131,10 @@
    "city": "copenhagen",
    "source": "kb.dk",
    "lat": 55.67318,
-   "lon": 12.58244
+   "lon": 12.58244,
+   "min_age": 4,
+   "max_age": 11,
+   "price": 0
   },
   {
    "id": "smk:77018:2027-01-24",
@@ -1024,7 +1171,7 @@
   {
    "id": "kb:boernenes-bibliotek-udsmyk-din-egen-yoyo",
    "title": "Børnenes Bibliotek: Udsmyk din egen yoyo",
-   "description": "",
+   "description": "Kreativt værksted i Børnenes Bibliotek på 2. sal i Den Sorte Diamant: udsmyk din egen yoyo. Der er også børnebøger, spil og udklædning. Søndag kl. 10-16, gratis, for børn på 4-11 år og deres voksne.",
    "url": "https://www.kb.dk/arrangementer/boernenes-bibliotek-udsmyk-din-egen-yoyo",
    "start": "2027-01-31T10:00:00+01:00",
    "end": "2027-01-31T16:00:00+01:00",
@@ -1034,7 +1181,10 @@
    "city": "copenhagen",
    "source": "kb.dk",
    "lat": 55.67318,
-   "lon": 12.58244
+   "lon": 12.58244,
+   "min_age": 4,
+   "max_age": 11,
+   "price": 0
   },
   {
    "id": "smk:77018:2027-01-31",
@@ -1071,7 +1221,7 @@
   {
    "id": "kb:boernenes-bibliotek-opfind-dit-eget-terningespil",
    "title": "Børnenes Bibliotek: Opfind dit eget terningespil",
-   "description": "",
+   "description": "Kreativt værksted i Børnenes Bibliotek på 2. sal i Den Sorte Diamant: opfind dit eget terningespil. Der er også børnebøger, spil og udklædning. Søndag kl. 10-16, gratis, for børn på 4-11 år og deres voksne.",
    "url": "https://www.kb.dk/arrangementer/boernenes-bibliotek-opfind-dit-eget-terningespil",
    "start": "2027-02-07T10:00:00+01:00",
    "end": "2027-02-07T16:00:00+01:00",
@@ -1081,7 +1231,10 @@
    "city": "copenhagen",
    "source": "kb.dk",
    "lat": 55.67318,
-   "lon": 12.58244
+   "lon": 12.58244,
+   "min_age": 4,
+   "max_age": 11,
+   "price": 0
   },
   {
    "id": "smk:77018:2027-02-07",
@@ -1102,7 +1255,7 @@
   {
    "id": "snm:paaskeferie-paa-museet",
    "title": "Påskeferie på museet",
-   "description": "",
+   "description": "Aktiviteter for hele familien i museets værksted i påskeferien, og forår i Botanisk Have, Palmehuset og Sommerfuglehuset lige ved siden af. Børn under 18 år går gratis ind.",
    "url": "https://snm.dk/da/arrangement/paaskeferie-paa-museet",
    "start": "2027-03-20T00:00:00+01:00",
    "end": "2027-03-29T23:59:00+02:00",
@@ -1112,7 +1265,8 @@
    "city": "copenhagen",
    "source": "snm.dk",
    "lat": 55.68708,
-   "lon": 12.57705
+   "lon": 12.57705,
+   "kids_free": true
   }
  ]
 }

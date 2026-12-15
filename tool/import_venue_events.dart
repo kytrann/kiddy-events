@@ -411,7 +411,7 @@ Future<List<Map<String, dynamic>>> _natmusEvents(DateTime now) async {
           place: _natmus,
           city: 'copenhagen',
           source: 'nationalmuseet.dk',
-        ),
+        )..['_tag'] = tags,
       );
     }
   }
@@ -555,6 +555,58 @@ Future<List<Map<String, dynamic>>> _dgbEvents(DateTime now) async {
   return out;
 }
 
+/// Our own texts (tool/venue_texts.json), keyed by the event's link, for
+/// the sources whose wording we don't copy. Events without one get a
+/// plain line built from facts, and are listed so a text can be written.
+void _addTexts(List<Map<String, dynamic>> events) {
+  final file = File('tool/venue_texts.json');
+  final texts = file.existsSync()
+      ? jsonDecode(file.readAsStringSync()) as Map<String, dynamic>
+      : <String, dynamic>{};
+  final missing = <String>{};
+  for (final e in events) {
+    final tag = e.remove('_tag') as String? ?? '';
+    if (e['source'] == 'smk.dk') continue;
+    final own = texts[e['url']];
+    if (own is Map) {
+      e.addAll({...own}..removeWhere((k, _) => k.startsWith('_')));
+      continue;
+    }
+    final title = e['title'] as String;
+    final kbKids = RegExp(r'^Børnenes Bibliotek:\s*(.+)$').firstMatch(title);
+    if (kbKids != null) {
+      final what = kbKids[1]!;
+      e
+        ..['description'] =
+            'Kreativt værksted i Børnenes Bibliotek på 2. sal i Den Sorte '
+            'Diamant: ${what[0].toLowerCase()}${what.substring(1)}. Der er '
+            'også børnebøger, spil og udklædning. Søndag kl. 10-16, gratis, '
+            'for børn på 4-11 år og deres voksne.'
+        ..['min_age'] = 4
+        ..['max_age'] = 11
+        ..['price'] = 0;
+    } else if (tag.contains('Familierundvisning')) {
+      e['description'] =
+          'Rundvisning for familier på Nationalmuseet. Se pris og book '
+          'plads på museets side.';
+    } else if (tag.contains('Familieaktivitet')) {
+      e
+        ..['description'] =
+            'Aktivitet for familier på Nationalmuseet. Børn under 18 år går '
+            'gratis ind.'
+        ..['kids_free'] = true;
+    } else {
+      missing.add('${e['title']}  ${e['url']}');
+    }
+  }
+  if (missing.isNotEmpty) {
+    stdout.writeln('No own text yet (add to tool/venue_texts.json):');
+    for (final m in missing) {
+      stdout.writeln('  $m');
+    }
+  }
+}
+
 Future<void> main() async {
   final now = DateTime.now();
   final events = <Map<String, dynamic>>[];
@@ -588,6 +640,7 @@ Future<void> main() async {
       stderr.writeln('  kept ${kept.length} of its events from last time');
     }
   }
+  _addTexts(events);
   events.sort((a, b) => (a['start'] as String).compareTo(b['start'] as String));
   file
     ..createSync(recursive: true)

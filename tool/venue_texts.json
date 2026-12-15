@@ -1,0 +1,71 @@
+{
+ "_about": "Our own short texts for venue events, written from the facts on each event's page (what you do, ages, price, booking). Keyed by the event's link. Never paste the venue's own wording here. The import lists events that have no text yet.",
+ "https://www.kb.dk/arrangementer/den-hemmelige-have-paa-magtens-oe": {
+  "description": "Hent en æske med opgavekort i butikken i Den Sorte Diamant, og gå på opdagelse i Bibliotekshaven: fugle, statuer og havens historie. Gratis, for børn på 5-11 år og deres voksne.",
+  "min_age": 5,
+  "max_age": 11,
+  "price": 0
+ },
+ "https://www.kb.dk/arrangementer/skatte-ekspeditionen-i-udstillingen-skatte": {
+  "description": "Lån skattekiste, lommelygte og ekspeditionskort i butikken, og løs opgaver sammen i udstillingen SKATTE. Gratis, for børn på 6-11 år og deres voksne.",
+  "min_age": 6,
+  "max_age": 11,
+  "price": 0
+ },
+ "https://www.kb.dk/arrangementer/den-store-diamantjagt": {
+  "description": "En skattejagt rundt i bibliotekets bygninger med kort, kompas og lommelygte. Hent tasken i butikken i Den Sorte Diamant og gå i gang, når det passer jer. Gratis, for børn på 6-12 år og deres voksne.",
+  "min_age": 6,
+  "max_age": 12,
+  "price": 0
+ },
+ "https://www.kb.dk/arrangementer/nattens-magi": {
+  "description": "En fortælletur gennem Den Sorte Diamant, hvor I møder kendte historiske personer på en skæg måde. Hent materialet i butikken og gå på egen hånd. Gratis, bedst for børn på 5-10 år.",
+  "min_age": 5,
+  "max_age": 10,
+  "price": 0
+ },
+ "https://www.dengamleby.dk/planlaeg-besog/program/nisseloftet/": {
+  "description": "Et kort nisseeventyr på et loft, hvor børn lærer at liste og hviske som nisser. Book et tidsrum på 25 minutter; 10 kr. pr. barn med én voksen. For børn til og med 1. klasse. Entré til Den Gamle By købes for sig.",
+  "min_age": 2,
+  "max_age": 7,
+  "price": 10
+ },
+ "https://www.dengamleby.dk/planlaeg-besog/program/bag-om-arets-dr-julekalender/": {
+  "description": "Følg en rute gennem byen forbi steder, kostumer og rekvisitter fra årets julekalender på DR. Med i entréen; børn under 18 år går gratis ind.",
+  "kids_free": true
+ },
+ "https://www.dengamleby.dk/planlaeg-besog/program/jul-i-den-gamle-by/": {
+  "description": "Juletraditioner fra 400 år i pyntede gader, butikker og hjem, med nisser, juletræ og julemad. Åbent alle dage i julen. Børn under 18 år går gratis ind; hverdage er roligst.",
+  "kids_free": true
+ },
+ "https://www.dengamleby.dk/planlaeg-besog/program/bamsejul/": {
+  "description": "Tag barnet og en bamse med på en tur rundt i byen efter julestemning, med risengrød til sidst. Start mellem kl. 14 og 15, ca. en time. 89 kr. pr. person; begrænsede pladser.",
+  "price": 89
+ },
+ "https://www.dengamleby.dk/planlaeg-besog/program/aftenjul/": {
+  "description": "Den Gamle By om aftenen kl. 18-21 med juletræer, lys i vinduerne og mørke gader. Kræver sin egen billet; børn under 18 år er gratis, men skal også have en.",
+  "kids_free": true
+ },
+ "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte": {
+  "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
+  "min_age": 8,
+  "max_age": 14,
+  "kids_free": true
+ },
+ "https://nationalmuseet.dk/begivenheder/mysterier-og-magi-hemmeligheder-paa-museet": {
+  "description": "Et mysteriespil for familien: find spor rundt på museet og opklar, hvem der har rodet i samlingerne. Ca. en time. Spillet koster 100 kr. i billetsalget. Fra ca. 8 år.",
+  "min_age": 8,
+  "max_age": 14,
+  "price": 100
+ },
+ "https://nationalmuseet.dk/begivenheder/voelvens-magiske-rejse": {
+  "description": "Familierundvisning om en pige fra vikingetiden, der bliver spåkvinde. En time, lørdag og søndag; book på forhånd. 50 kr. pr. barn med én gratis voksen. For børn på 5-11 år.",
+  "min_age": 5,
+  "max_age": 11,
+  "price": 50
+ },
+ "https://snm.dk/da/arrangement/paaskeferie-paa-museet": {
+  "description": "Aktiviteter for hele familien i museets værksted i påskeferien, og forår i Botanisk Have, Palmehuset og Sommerfuglehuset lige ved siden af. Børn under 18 år går gratis ind.",
+  "kids_free": true
+ }
+}
