@@ -607,6 +607,36 @@ void _addTexts(List<Map<String, dynamic>> events) {
   }
 }
 
+/// A free photo (tool/venue_photos.json) for events whose venue's own
+/// pictures we don't copy, with the credit its licence asks for.
+void _addPhotos(List<Map<String, dynamic>> events) {
+  final file = File('tool/venue_photos.json');
+  if (!file.existsSync()) return;
+  final cfg = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
+  final photos = cfg['photos'] as Map<String, dynamic>;
+  final rules = (cfg['rules'] as List).cast<Map<String, dynamic>>();
+  for (final e in events) {
+    if (e['image'] != null) continue;
+    for (final r in rules) {
+      if (r['source'] != e['source']) continue;
+      if (r['city'] != null && r['city'] != e['city']) continue;
+      if (r['url'] != null && !(e['url'] as String).contains(r['url'])) {
+        continue;
+      }
+      final t = r['title'] as String?;
+      if (t != null &&
+          !RegExp(
+            t.replaceFirst('(?i)', ''),
+            caseSensitive: !t.startsWith('(?i)'),
+          ).hasMatch(e['title'] as String)) {
+        continue;
+      }
+      e['photo'] = photos[r['photo']];
+      break;
+    }
+  }
+}
+
 Future<void> main() async {
   final now = DateTime.now();
   final events = <Map<String, dynamic>>[];
@@ -651,6 +681,7 @@ Future<void> main() async {
     }
   }
   _addTexts(events);
+  _addPhotos(events);
   events.sort((a, b) => (a['start'] as String).compareTo(b['start'] as String));
   file
     ..createSync(recursive: true)

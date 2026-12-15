@@ -1,0 +1,70 @@
+{
+ "_about": "Freely licensed photos (Wikimedia Commons) shown on venue events instead of the venues' own pictures. Copies are served from docs/img; the credit is shown with each photo, as the licences require. 'rules' are tried in order: the first whose source matches and whose url/title pattern (if any) matches wins.",
+ "photos": {
+  "kb-sorte-diamant": {
+   "url": "https://kytrann.github.io/kiddy-events/img/kb-sorte-diamant.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Black_Diamond_Royal_Danish_Library_Copenhagen_Slotsholmen_2014_01.jpg",
+   "license": "CC BY 4.0",
+   "author": "Julian Herzog"
+  },
+  "kb-bibliotekshaven": {
+   "url": "https://kytrann.github.io/kiddy-events/img/kb-bibliotekshaven.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bibliotekshaven_p%C3%A5_Slotsholmen.jpg",
+   "license": "CC BY 3.0",
+   "author": "Tanya Dedyukhina"
+  },
+  "natmus": {
+   "url": "https://kytrann.github.io/kiddy-events/img/natmus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DO-udstilling-2008_DO-10789_original.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
+  },
+  "snm": {
+   "url": "https://kytrann.github.io/kiddy-events/img/snm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Geologisk_Museum_K%C3%B8benhavn.jpg",
+   "license": "CC BY 4.0",
+   "author": "Orf3us"
+  },
+  "dgb": {
+   "url": "https://kytrann.github.io/kiddy-events/img/dgb.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Den_Gamle_By,_Aarhus,_Denmark_28.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Simon Burchell"
+  },
+  "dgb-jul": {
+   "url": "https://kytrann.github.io/kiddy-events/img/dgb-jul.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Den_Gamle_By,_Jul_2019.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Kenny Arne Lang Antonsen"
+  }
+ },
+ "rules": [
+  {
+   "source": "kb.dk",
+   "url": "den-hemmelige-have",
+   "photo": "kb-bibliotekshaven"
+  },
+  {
+   "source": "kb.dk",
+   "city": "copenhagen",
+   "photo": "kb-sorte-diamant"
+  },
+  {
+   "source": "nationalmuseet.dk",
+   "photo": "natmus"
+  },
+  {
+   "source": "snm.dk",
+   "photo": "snm"
+  },
+  {
+   "source": "dengamleby.dk",
+   "title": "(?i)jul|nisse|bamse",
+   "photo": "dgb-jul"
+  },
+  {
+   "source": "dengamleby.dk",
+   "photo": "dgb"
+  }
+ ]
+}
