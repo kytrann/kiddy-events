@@ -5,8 +5,10 @@ in Danish cities, and publishes them as JSON with GitHub Pages.
 
 - `tool/import_library_events.dart`: the public libraries' calendars
   (the shared library CMS, `/api/v1/events`).
-- `tool/import_venue_events.dart`: venues with a public calendar API
-  (today: SMK, Statens Museum for Kunst).
+- `tool/import_venue_events.dart`: venues' own calendars: SMK, Det Kgl.
+  Bibliotek, Nationalmuseet, Statens Naturhistoriske Museum and Den Gamle By.
+  From pages that aren't an API, only facts are kept (title, dates, place,
+  link), not texts or pictures.
 - `.github/workflows/daily-import.yml`: runs both every night at 03:15 UTC
   and commits the result to `docs/`.
 
