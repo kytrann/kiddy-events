@@ -59,7 +59,7 @@ Future<String> _get(Uri uri) async {
   for (var attempt = 1; ; attempt++) {
     final client = HttpClient()
       ..userAgent = _ua
-      ..connectionTimeout = const Duration(seconds: 20);
+      ..connectionTimeout = const Duration(seconds: 40);
     try {
       // A server that stops answering mustn't hang the daily job.
       const limit = Duration(seconds: 40);
@@ -559,22 +559,37 @@ Future<void> main() async {
   final now = DateTime.now();
   final events = <Map<String, dynamic>>[];
   final failed = <String>[];
-  for (final (name, load) in [
-    ('SMK', _smkEvents),
-    ('KB', _kbEvents),
-    ('Nationalmuseet', _natmusEvents),
-    ('SNM', _snmEvents),
-    ('Den Gamle By', _dgbEvents),
+  final file = File('$_outDir/dk_venue_events.json');
+  // Yesterday's events, to fall back on for a source that is down today.
+  final previous = file.existsSync()
+      ? ((jsonDecode(file.readAsStringSync()) as Map)['events'] as List)
+            .cast<Map<String, dynamic>>()
+      : <Map<String, dynamic>>[];
+  for (final (name, source, load) in [
+    ('SMK', 'smk.dk', _smkEvents),
+    ('KB', 'kb.dk', _kbEvents),
+    ('Nationalmuseet', 'nationalmuseet.dk', _natmusEvents),
+    ('SNM', 'snm.dk', _snmEvents),
+    ('Den Gamle By', 'dengamleby.dk', _dgbEvents),
   ]) {
     try {
       events.addAll(await load(now));
     } catch (e) {
       stderr.writeln('$name failed: $e');
       failed.add(name);
+      final today = _day(now);
+      final kept = [
+        for (final e in previous)
+          if (e['source'] == source &&
+              (e['end'] as String).substring(0, 10).compareTo(today) >= 0)
+            e,
+      ];
+      events.addAll(kept);
+      stderr.writeln('  kept ${kept.length} of its events from last time');
     }
   }
   events.sort((a, b) => (a['start'] as String).compareTo(b['start'] as String));
-  File('$_outDir/dk_venue_events.json')
+  file
     ..createSync(recursive: true)
     ..writeAsStringSync(
       const JsonEncoder.withIndent(' ').convert({

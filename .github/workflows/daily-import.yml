@@ -27,7 +27,10 @@ jobs:
         run: dart run tool/import_library_events.dart
       - name: Venue events
         run: dart run tool/import_venue_events.dart
+      # A source that fails marks the run as failed (so it gets noticed), but
+      # everything that worked is still checked and published.
       - name: Check the files before publishing
+        if: ${{ !cancelled() }}
         run: |
           for f in docs/dk_events.json docs/dk_venue_events.json; do
             python3 -c "import json,sys; d=json.load(open('$f')); assert isinstance(d['events'], list); print('$f', len(d['events']), 'events')"
@@ -36,6 +39,7 @@ jobs:
           # with an empty file.
           python3 -c "import json; assert len(json.load(open('docs/dk_events.json'))['events']) > 50, 'too few library events'"
       - name: Publish
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "event-import-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
