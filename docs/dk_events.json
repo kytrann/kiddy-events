@@ -1,6 +1,6 @@
 {
  "source": "Danish public libraries (DPL CMS event API)",
- "imported": "2026-12-15T20:52:01.698984Z",
+ "imported": "2026-12-15T21:46:47.749340Z",
  "events": [
   {
    "id": "lib:83ca4b59-1d54-481b-bb56-21bee93ddf6c",
@@ -176,23 +176,6 @@
    "lon": 12.491309
   },
   {
-   "id": "lib:78c3678c-09ef-4a9a-8c5f-d50b7a473b37",
-   "title": "Adventslørdag: Jule-bio med popcorn (Fra 3 år)",
-   "description": "Vi viser hyggelige julefilm i biblioteket.",
-   "url": "https://bibliotek.kk.dk/sydhavnens-bibliotek/arrangementer/film/adventslordag-jule-bio-med-popcorn-fra-3-ar",
-   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/Jule-bio.png?h=ae1281eb&itok=YPd-vObj",
-   "start": "2026-12-19T10:30:00+01:00",
-   "end": "2026-12-19T12:00:00+01:00",
-   "all_day": false,
-   "venue": "Sydhavnens Bibliotek",
-   "address": "Wagnersvej 19, 2450 København SV",
-   "city": "copenhagen",
-   "price": 0.0,
-   "source": "bibliotek.kk.dk",
-   "lat": 55.646783,
-   "lon": 12.529608
-  },
-  {
    "id": "lib:3af7d400-eb65-41fe-962b-9748ed9d6c42",
    "title": "Venteliste! Børnejulekoncert med Skrallebang",
    "description": "Arrangementet er udsolgt, men du kan tilmelde dig ventelisten på billetto.dk. En hyggelig julekoncert som bringer enhver i julehumør. Syng, dans og leg julen ind sammen med dine voksne og Skrallebang.",
@@ -209,6 +192,23 @@
    "source": "bibliotek.kk.dk",
    "lat": 55.665343,
    "lon": 12.513107
+  },
+  {
+   "id": "lib:78c3678c-09ef-4a9a-8c5f-d50b7a473b37",
+   "title": "Adventslørdag: Jule-bio med popcorn (Fra 3 år)",
+   "description": "Vi viser hyggelige julefilm i biblioteket.",
+   "url": "https://bibliotek.kk.dk/sydhavnens-bibliotek/arrangementer/film/adventslordag-jule-bio-med-popcorn-fra-3-ar",
+   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/Jule-bio.png?h=ae1281eb&itok=YPd-vObj",
+   "start": "2026-12-19T10:30:00+01:00",
+   "end": "2026-12-19T12:00:00+01:00",
+   "all_day": false,
+   "venue": "Sydhavnens Bibliotek",
+   "address": "Wagnersvej 19, 2450 København SV",
+   "city": "copenhagen",
+   "price": 0.0,
+   "source": "bibliotek.kk.dk",
+   "lat": 55.646783,
+   "lon": 12.529608
   },
   {
    "id": "lib:fb3b8f07-a665-48fa-beef-56431290d667",
@@ -262,6 +262,24 @@
    "lon": 12.513107
   },
   {
+   "id": "lib:c3334256-e49a-40a0-9808-8a6bf1730f52",
+   "title": "Kom i julestemning på biblioteket",
+   "description": "Lav julepynt, pynt juletræet og lyt til de dejligste julemelodier",
+   "url": "https://bibliotek.kk.dk/orestad-bibliotek/arrangementer/faellesskaber/kom-i-julestemning-pa-biblioteket",
+   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/Kom%20i%20julestemning%20Lucas%20web.png?h=140654da&itok=OSfyLkwN",
+   "start": "2026-12-20T11:00:00+01:00",
+   "end": "2026-12-20T13:00:00+01:00",
+   "all_day": false,
+   "venue": "Ørestad Bibliotek",
+   "address": "Arne Jacobsens Allé 19, 2300 København S",
+   "city": "copenhagen",
+   "min_age": 0,
+   "max_age": 12,
+   "source": "bibliotek.kk.dk",
+   "lat": 55.631286,
+   "lon": 12.580964
+  },
+  {
    "id": "lib:7ffccedc-e374-4428-afc6-d8c03e897441",
    "title": "Fællessang og Koncert med Otso Mielonen og Ivar Asheim",
    "description": "Musikalske vitaminer for hele familien",
@@ -279,24 +297,6 @@
    "source": "bibliotek.kk.dk",
    "lat": 55.699199,
    "lon": 12.542721
-  },
-  {
-   "id": "lib:c3334256-e49a-40a0-9808-8a6bf1730f52",
-   "title": "Kom i julestemning på biblioteket",
-   "description": "Lav julepynt, pynt juletræet og lyt til de dejligste julemelodier",
-   "url": "https://bibliotek.kk.dk/orestad-bibliotek/arrangementer/faellesskaber/kom-i-julestemning-pa-biblioteket",
-   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/Kom%20i%20julestemning%20Lucas%20web.png?h=140654da&itok=OSfyLkwN",
-   "start": "2026-12-20T11:00:00+01:00",
-   "end": "2026-12-20T13:00:00+01:00",
-   "all_day": false,
-   "venue": "Ørestad Bibliotek",
-   "address": "Arne Jacobsens Allé 19, 2300 København S",
-   "city": "copenhagen",
-   "min_age": 0,
-   "max_age": 12,
-   "source": "bibliotek.kk.dk",
-   "lat": 55.631286,
-   "lon": 12.580964
   },
   {
    "id": "lib:8a373776-a13a-49a6-bf1c-32863cfe36f3",
@@ -3226,6 +3226,24 @@
    "lon": 10.388347
   },
   {
+   "id": "lib:8f6b9432-b6fa-41ad-b5ac-38d4a84efe08",
+   "title": "Pandekagedagen på Tarup Bibliotek",
+   "description": "Vi fejrer pandekage-dagen. Der er pandekager til både børn og voksne i tidsrummet 10.00-11.30 (eller indtil der ikke er flere!)",
+   "url": "https://www.odensebib.dk/tarup-bibliotek/arrangementer/born-og-unge/born/pandekagedagen-pa-tarup-bibliotek-1",
+   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/Pandekagedagen%2027.png?h=54fea91b&itok=M9Q9v7gt",
+   "start": "2027-02-09T10:00:00+01:00",
+   "end": "2027-02-09T11:30:00+01:00",
+   "all_day": false,
+   "venue": "Tarup Bibliotek",
+   "address": "Rugvang 40, 5210 Odense NV",
+   "city": "odense",
+   "min_age": 3,
+   "max_age": 10,
+   "source": "www.odensebib.dk",
+   "lat": 55.410081,
+   "lon": 10.336398
+  },
+  {
    "id": "lib:2fbb6e66-d74d-4127-a1c1-bff677c504ee",
    "title": "Pandekagedagen på Vollsmose Bibliotek",
    "description": "Meld dig til Pandekagedagen på Vollsmose Bibliotek",
@@ -3261,24 +3279,6 @@
    "source": "www.odensebib.dk",
    "lat": 55.365684,
    "lon": 10.373514
-  },
-  {
-   "id": "lib:8f6b9432-b6fa-41ad-b5ac-38d4a84efe08",
-   "title": "Pandekagedagen på Tarup Bibliotek",
-   "description": "Vi fejrer pandekage-dagen. Der er pandekager til både børn og voksne i tidsrummet 10.00-11.30 (eller indtil der ikke er flere!)",
-   "url": "https://www.odensebib.dk/tarup-bibliotek/arrangementer/born-og-unge/born/pandekagedagen-pa-tarup-bibliotek-1",
-   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/Pandekagedagen%2027.png?h=54fea91b&itok=M9Q9v7gt",
-   "start": "2027-02-09T10:00:00+01:00",
-   "end": "2027-02-09T11:30:00+01:00",
-   "all_day": false,
-   "venue": "Tarup Bibliotek",
-   "address": "Rugvang 40, 5210 Odense NV",
-   "city": "odense",
-   "min_age": 3,
-   "max_age": 10,
-   "source": "www.odensebib.dk",
-   "lat": 55.410081,
-   "lon": 10.336398
   },
   {
    "id": "lib:e03737a6-049a-49b7-b8b8-b36474523b5c",
@@ -3372,6 +3372,24 @@
    "lon": 10.336398
   },
   {
+   "id": "lib:62dd3558-4c9c-4c83-aa05-d5f114c25c21",
+   "title": "Vinterkryds med dyr - vinterferie på Tarup Bibliotek",
+   "description": "Kom og løs en vinterkryds med dyr - og få en lille præmier!",
+   "url": "https://www.odensebib.dk/tarup-bibliotek/arrangementer/born-og-unge/born/vinterkryds-med-dyr-vinterferie-pa-tarup-1",
+   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/27%20Vinterkryds%20.png?h=54fea91b&itok=Zp5WuHMf",
+   "start": "2027-02-16T10:00:00+01:00",
+   "end": "2027-02-16T16:00:00+01:00",
+   "all_day": false,
+   "venue": "Tarup Bibliotek",
+   "address": "Rugvang 40, 5210 Odense NV",
+   "city": "odense",
+   "min_age": 4,
+   "max_age": 12,
+   "source": "www.odensebib.dk",
+   "lat": 55.410081,
+   "lon": 10.336398
+  },
+  {
    "id": "lib:c39591a5-cead-4a5d-a8ad-7819dff42b0e",
    "title": "Lyt med lyd: Musikalsk højtlæsning (for de 1-3-årige)",
    "description": "Hvilke lyde laver en bog? Kom til en særlig højtlæsning, hvor en børnebibliotekar læser en billedbog op, mens en musiker improviserer musik til oplæsningen.",
@@ -3389,24 +3407,6 @@
    "source": "www.odensebib.dk",
    "lat": 55.401194,
    "lon": 10.388347
-  },
-  {
-   "id": "lib:62dd3558-4c9c-4c83-aa05-d5f114c25c21",
-   "title": "Vinterkryds med dyr - vinterferie på Tarup Bibliotek",
-   "description": "Kom og løs en vinterkryds med dyr - og få en lille præmier!",
-   "url": "https://www.odensebib.dk/tarup-bibliotek/arrangementer/born-og-unge/born/vinterkryds-med-dyr-vinterferie-pa-tarup-1",
-   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/27%20Vinterkryds%20.png?h=54fea91b&itok=Zp5WuHMf",
-   "start": "2027-02-16T10:00:00+01:00",
-   "end": "2027-02-16T16:00:00+01:00",
-   "all_day": false,
-   "venue": "Tarup Bibliotek",
-   "address": "Rugvang 40, 5210 Odense NV",
-   "city": "odense",
-   "min_age": 4,
-   "max_age": 12,
-   "source": "www.odensebib.dk",
-   "lat": 55.410081,
-   "lon": 10.336398
   },
   {
    "id": "lib:e019631c-d8f9-4573-93aa-51973215e89b",
