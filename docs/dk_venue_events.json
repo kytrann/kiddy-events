@@ -1,12 +1,12 @@
 {
  "source": "Venue calendars (SMK, Det Kgl. Bibliotek, Nationalmuseet, Statens Naturhistoriske Museum, Den Gamle By)",
- "imported": "2026-12-24T10:16:12.319475Z",
+ "imported": "2026-12-25T10:26:06.878194Z",
  "last_ok": {
-  "smk.dk": "2026-12-23",
-  "kb.dk": "2026-12-24",
-  "nationalmuseet.dk": "2026-12-24",
-  "snm.dk": "2026-12-24",
-  "dengamleby.dk": "2026-12-23"
+  "smk.dk": "2026-12-25",
+  "kb.dk": "2026-12-25",
+  "nationalmuseet.dk": "2026-12-25",
+  "snm.dk": "2026-12-25",
+  "dengamleby.dk": "2026-12-25"
  },
  "events": [
   {
@@ -106,10 +106,10 @@
    }
   },
   {
-   "id": "dgb:jul-i-den-gamle-by",
-   "title": "Jul i Den Gamle By",
-   "description": "Juletraditioner fra 400 år i pyntede gader, butikker og hjem, med nisser, juletræ og julemad. Åbent alle dage i julen. Børn under 18 år går gratis ind; hverdage er roligst.",
-   "url": "https://www.dengamleby.dk/planlaeg-besog/program/jul-i-den-gamle-by/",
+   "id": "dgb:bag-om-arets-dr-julekalender",
+   "title": "Bag om årets DR-julekalender",
+   "description": "Følg en rute gennem byen forbi steder, kostumer og rekvisitter fra årets julekalender på DR. Med i entréen; børn under 18 år går gratis ind.",
+   "url": "https://www.dengamleby.dk/planlaeg-besog/program/bag-om-arets-dr-julekalender/",
    "start": "2026-11-14T00:00:00+01:00",
    "end": "2026-12-31T23:59:00+01:00",
    "all_day": true,
@@ -128,10 +128,10 @@
    }
   },
   {
-   "id": "dgb:bag-om-arets-dr-julekalender",
-   "title": "Bag om årets DR-julekalender",
-   "description": "Følg en rute gennem byen forbi steder, kostumer og rekvisitter fra årets julekalender på DR. Med i entréen; børn under 18 år går gratis ind.",
-   "url": "https://www.dengamleby.dk/planlaeg-besog/program/bag-om-arets-dr-julekalender/",
+   "id": "dgb:jul-i-den-gamle-by",
+   "title": "Jul i Den Gamle By",
+   "description": "Juletraditioner fra 400 år i pyntede gader, butikker og hjem, med nisser, juletræ og julemad. Åbent alle dage i julen. Børn under 18 år går gratis ind; hverdage er roligst.",
+   "url": "https://www.dengamleby.dk/planlaeg-besog/program/jul-i-den-gamle-by/",
    "start": "2026-11-14T00:00:00+01:00",
    "end": "2026-12-31T23:59:00+01:00",
    "all_day": true,
@@ -758,22 +758,6 @@
    "lon": 12.57842
   },
   {
-   "id": "smk:77018:2027-01-10",
-   "title": "Vinter i Værkstedet",
-   "description": "Snefnug og stjerneskud!",
-   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
-   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
-   "start": "2027-01-10T10:00:00+01:00",
-   "end": "2027-01-10T16:00:00+01:00",
-   "all_day": false,
-   "venue": "SMK – Statens Museum for Kunst",
-   "address": "Sølvgade 48-50, 1307 København K",
-   "city": "copenhagen",
-   "source": "smk.dk",
-   "lat": 55.68877,
-   "lon": 12.57842
-  },
-  {
    "id": "natmus:3ec4f78f-7f8c-4485-88fe-ec4ed119fa3a:2027-01-10",
    "title": "Vølvens Magiske Rejse",
    "description": "Familierundvisning om en pige fra vikingetiden, der bliver spåkvinde. En time, lørdag og søndag; book på forhånd. 50 kr. pr. barn med én gratis voksen. For børn på 5-11 år.",
@@ -796,6 +780,22 @@
     "license": "CC BY-SA 3.0",
     "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
    }
+  },
+  {
+   "id": "smk:77018:2027-01-10",
+   "title": "Vinter i Værkstedet",
+   "description": "Snefnug og stjerneskud!",
+   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
+   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
+   "start": "2027-01-10T10:00:00+01:00",
+   "end": "2027-01-10T16:00:00+01:00",
+   "all_day": false,
+   "venue": "SMK – Statens Museum for Kunst",
+   "address": "Sølvgade 48-50, 1307 København K",
+   "city": "copenhagen",
+   "source": "smk.dk",
+   "lat": 55.68877,
+   "lon": 12.57842
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-10",
@@ -934,22 +934,6 @@
    }
   },
   {
-   "id": "smk:77018:2027-01-16",
-   "title": "Vinter i Værkstedet",
-   "description": "Snefnug og stjerneskud!",
-   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
-   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
-   "start": "2027-01-16T10:00:00+01:00",
-   "end": "2027-01-16T16:00:00+01:00",
-   "all_day": false,
-   "venue": "SMK – Statens Museum for Kunst",
-   "address": "Sølvgade 48-50, 1307 København K",
-   "city": "copenhagen",
-   "source": "smk.dk",
-   "lat": 55.68877,
-   "lon": 12.57842
-  },
-  {
    "id": "natmus:3ec4f78f-7f8c-4485-88fe-ec4ed119fa3a:2027-01-16",
    "title": "Vølvens Magiske Rejse",
    "description": "Familierundvisning om en pige fra vikingetiden, der bliver spåkvinde. En time, lørdag og søndag; book på forhånd. 50 kr. pr. barn med én gratis voksen. For børn på 5-11 år.",
@@ -998,13 +982,13 @@
    }
   },
   {
-   "id": "smk:77578:2027-01-16",
-   "title": "Fyld kurven",
-   "description": "Fællesskaber og mad",
-   "url": "https://www.smk.dk/event/familietur-fyld-kurven/",
-   "image": "https://www.smk.dk/wp-content/uploads/2026/08/BR-installation-Vi-tar-opvasken-2020-foto-Frida-Gregersen-1600x1067.jpg",
-   "start": "2027-01-16T13:00:00+01:00",
-   "end": "2027-01-16T13:30:00+01:00",
+   "id": "smk:77018:2027-01-16",
+   "title": "Vinter i Værkstedet",
+   "description": "Snefnug og stjerneskud!",
+   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
+   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
+   "start": "2027-01-16T10:00:00+01:00",
+   "end": "2027-01-16T16:00:00+01:00",
    "all_day": false,
    "venue": "SMK – Statens Museum for Kunst",
    "address": "Sølvgade 48-50, 1307 København K",
@@ -1014,13 +998,13 @@
    "lon": 12.57842
   },
   {
-   "id": "smk:77018:2027-01-17",
-   "title": "Vinter i Værkstedet",
-   "description": "Snefnug og stjerneskud!",
-   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
-   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
-   "start": "2027-01-17T10:00:00+01:00",
-   "end": "2027-01-17T16:00:00+01:00",
+   "id": "smk:77578:2027-01-16",
+   "title": "Fyld kurven",
+   "description": "Fællesskaber og mad",
+   "url": "https://www.smk.dk/event/familietur-fyld-kurven/",
+   "image": "https://www.smk.dk/wp-content/uploads/2026/08/BR-installation-Vi-tar-opvasken-2020-foto-Frida-Gregersen-1600x1067.jpg",
+   "start": "2027-01-16T13:00:00+01:00",
+   "end": "2027-01-16T13:30:00+01:00",
    "all_day": false,
    "venue": "SMK – Statens Museum for Kunst",
    "address": "Sølvgade 48-50, 1307 København K",
@@ -1076,6 +1060,22 @@
     "license": "CC BY-SA 3.0",
     "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
    }
+  },
+  {
+   "id": "smk:77018:2027-01-17",
+   "title": "Vinter i Værkstedet",
+   "description": "Snefnug og stjerneskud!",
+   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
+   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
+   "start": "2027-01-17T10:00:00+01:00",
+   "end": "2027-01-17T16:00:00+01:00",
+   "all_day": false,
+   "venue": "SMK – Statens Museum for Kunst",
+   "address": "Sølvgade 48-50, 1307 København K",
+   "city": "copenhagen",
+   "source": "smk.dk",
+   "lat": 55.68877,
+   "lon": 12.57842
   },
   {
    "id": "smk:77578:2027-01-17",
@@ -1190,6 +1190,22 @@
    }
   },
   {
+   "id": "smk:77018:2027-01-23",
+   "title": "Vinter i Værkstedet",
+   "description": "Snefnug og stjerneskud!",
+   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
+   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
+   "start": "2027-01-23T10:00:00+01:00",
+   "end": "2027-01-23T16:00:00+01:00",
+   "all_day": false,
+   "venue": "SMK – Statens Museum for Kunst",
+   "address": "Sølvgade 48-50, 1307 København K",
+   "city": "copenhagen",
+   "source": "smk.dk",
+   "lat": 55.68877,
+   "lon": 12.57842
+  },
+  {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-23",
    "title": "Nøglen til det ukendte",
    "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
@@ -1236,22 +1252,6 @@
     "license": "CC BY-SA 3.0",
     "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
    }
-  },
-  {
-   "id": "smk:77018:2027-01-23",
-   "title": "Vinter i Værkstedet",
-   "description": "Snefnug og stjerneskud!",
-   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
-   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
-   "start": "2027-01-23T10:00:00+01:00",
-   "end": "2027-01-23T16:00:00+01:00",
-   "all_day": false,
-   "venue": "SMK – Statens Museum for Kunst",
-   "address": "Sølvgade 48-50, 1307 København K",
-   "city": "copenhagen",
-   "source": "smk.dk",
-   "lat": 55.68877,
-   "lon": 12.57842
   },
   {
    "id": "smk:77578:2027-01-23",
