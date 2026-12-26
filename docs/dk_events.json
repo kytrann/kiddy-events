@@ -1,6 +1,6 @@
 {
  "source": "Danish public libraries (DPL CMS event API)",
- "imported": "2026-12-25T10:24:27.418021Z",
+ "imported": "2026-12-26T09:50:57.352642Z",
  "events": [
   {
    "id": "lib:83ca4b59-1d54-481b-bb56-21bee93ddf6c",
@@ -7408,7 +7408,7 @@
   {
    "id": "lib:cc50b141-4456-4619-bb37-0d0e1915206c",
    "title": "Velkommen til Valhalla",
-   "description": "Der er et begrænset antal billetter i forsalg til dette arrangement. Forsalget slutter juleaften kl. 18.00. Det almindelige billetsalg starter d. 8/1-27.",
+   "description": "Mød forfatter Kenneth Bøgh Andersen og illustrator Peter Madsen, når de tager os med ind i Valhallas fantastiske univers.",
    "url": "https://fredericiabib.dk/fredericia-bibliotek/arrangementer/born/velkommen-til-valhalla",
    "image": "https://fredericiabib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/Valhalla.jpg?h=66b2a434&itok=dCNwA1jM",
    "start": "2027-02-06T15:00:00+01:00",
