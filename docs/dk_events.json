@@ -1,6 +1,6 @@
 {
  "source": "Danish public libraries (DPL CMS event API)",
- "imported": "2026-12-26T09:50:57.352642Z",
+ "imported": "2026-12-27T10:11:33.157655Z",
  "events": [
   {
    "id": "lib:83ca4b59-1d54-481b-bb56-21bee93ddf6c",
@@ -3774,22 +3774,6 @@
    "lon": 10.336398
   },
   {
-   "id": "lib:f904cf09-2bfe-4a20-a9ee-cb6a853377cc",
-   "title": "Krea-aktivitet: Påske",
-   "description": "Vi sætter krea-ting frem i anledningen af påsken, som I kan hygge med og tage med hjem og pynte.",
-   "url": "https://www.odensebib.dk/hovedbiblioteket/arrangementer/born-og-unge/born/krea-aktivitet-paske",
-   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/Design%20uden%20navn%20%287%29.png?h=c74750f6&itok=Ejg9dk5f",
-   "start": "2027-03-22T10:00:00+01:00",
-   "end": "2027-03-22T17:00:00+01:00",
-   "all_day": false,
-   "venue": "Hovedbiblioteket",
-   "address": "Østre Stationsvej 15, 5000 Odense C",
-   "city": "odense",
-   "source": "www.odensebib.dk",
-   "lat": 55.401194,
-   "lon": 10.388347
-  },
-  {
    "id": "lib:d2a4cf5c-d559-48bb-9e25-4b88bfc17ee2",
    "title": "Påskekrea",
    "description": "Vi har fjer, tusher, pynteæg i alle størrelser, perler i alle farver - ja, alt man skal bruge til fantasifuld påskekrea.",
@@ -3804,6 +3788,22 @@
    "source": "www.odensebib.dk",
    "lat": 55.365684,
    "lon": 10.373514
+  },
+  {
+   "id": "lib:f904cf09-2bfe-4a20-a9ee-cb6a853377cc",
+   "title": "Krea-aktivitet: Påske",
+   "description": "Vi sætter krea-ting frem i anledningen af påsken, som I kan hygge med og tage med hjem og pynte.",
+   "url": "https://www.odensebib.dk/hovedbiblioteket/arrangementer/born-og-unge/born/krea-aktivitet-paske",
+   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/Design%20uden%20navn%20%287%29.png?h=c74750f6&itok=Ejg9dk5f",
+   "start": "2027-03-22T10:00:00+01:00",
+   "end": "2027-03-22T17:00:00+01:00",
+   "all_day": false,
+   "venue": "Hovedbiblioteket",
+   "address": "Østre Stationsvej 15, 5000 Odense C",
+   "city": "odense",
+   "source": "www.odensebib.dk",
+   "lat": 55.401194,
+   "lon": 10.388347
   },
   {
    "id": "lib:def86372-2fb3-44ee-86e7-f88e9ce18ab4",
