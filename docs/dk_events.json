@@ -1,25 +1,7 @@
 {
  "source": "Danish public libraries (DPL CMS event API)",
- "imported": "2026-12-30T10:39:26.416528Z",
+ "imported": "2026-12-31T10:45:27.869464Z",
  "events": [
-  {
-   "id": "lib:83ca4b59-1d54-481b-bb56-21bee93ddf6c",
-   "title": "Fang Fortællingen - Lille Virgil-udstilling",
-   "description": "Gå på opdagelse i universet fra den elskede børnebog",
-   "url": "https://bibliotek.kk.dk/blagardens-bibliotek/arrangementer/born-og-unge/fang-fortaellingen-lille-virgil-udstilling",
-   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-10/lille%20Virgil.jpg?h=560fc75e&itok=qfUV8kUK",
-   "start": "2026-11-04T14:00:00+01:00",
-   "end": "2026-12-30T17:00:00+01:00",
-   "all_day": false,
-   "venue": "Blågårdens Bibliotek",
-   "address": "Blågårds Plads 5, 2200 København N",
-   "city": "copenhagen",
-   "min_age": 0,
-   "max_age": 12,
-   "source": "bibliotek.kk.dk",
-   "lat": 55.686091,
-   "lon": 12.55677
-  },
   {
    "id": "lib:11cdc77f-847f-482d-a809-8cdf67839db7",
    "title": "Nytårsforsæt-skattejagt",
@@ -394,6 +376,25 @@
    "lon": 12.543715
   },
   {
+   "id": "lib:93288d3d-4a09-4a03-b7d7-449ed2b99060",
+   "title": "Lørdagsrytmik 3-6 år",
+   "description": "Kom og vær med til musikalsk legestue for børn mellem 3-6 år med Jane Okine.",
+   "url": "https://bibliotek.kk.dk/sydhavnens-bibliotek/arrangementer/musik/lordagsrytmik-3-6-ar/2027-01-23",
+   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/L%C3%B8rdagsrytmikskabelon%20i%20tre%20formater%20%281%29.png?h=d1cb525d&itok=wFJ-7Syy",
+   "start": "2027-01-23T10:30:00+01:00",
+   "end": "2027-01-23T11:15:00+01:00",
+   "all_day": false,
+   "venue": "Sydhavnens Bibliotek",
+   "address": "Wagnersvej 19, 2450 København SV",
+   "city": "copenhagen",
+   "min_age": 3,
+   "max_age": 9,
+   "price": 50.0,
+   "source": "bibliotek.kk.dk",
+   "lat": 55.646783,
+   "lon": 12.529608
+  },
+  {
    "id": "lib:c9facf98-293e-4c3b-83fd-1609e20441ae",
    "title": "Lørdagsrytmik 2-4 år",
    "description": "Syng, dans og leg jer gennem en hyggelig lørdag med rytmik for børn på 2-4 år og deres voksne. I selskab med rytmikpædagog Daggrós får I en sanselig stund med musik, bevægelse og nærvær.",
@@ -429,25 +430,6 @@
    "source": "bibliotek.kk.dk",
    "lat": 55.665343,
    "lon": 12.513107
-  },
-  {
-   "id": "lib:93288d3d-4a09-4a03-b7d7-449ed2b99060",
-   "title": "Lørdagsrytmik 3-6 år",
-   "description": "Kom og vær med til musikalsk legestue for børn mellem 3-6 år med Jane Okine.",
-   "url": "https://bibliotek.kk.dk/sydhavnens-bibliotek/arrangementer/musik/lordagsrytmik-3-6-ar/2027-01-23",
-   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/L%C3%B8rdagsrytmikskabelon%20i%20tre%20formater%20%281%29.png?h=d1cb525d&itok=wFJ-7Syy",
-   "start": "2027-01-23T10:30:00+01:00",
-   "end": "2027-01-23T11:15:00+01:00",
-   "all_day": false,
-   "venue": "Sydhavnens Bibliotek",
-   "address": "Wagnersvej 19, 2450 København SV",
-   "city": "copenhagen",
-   "min_age": 3,
-   "max_age": 9,
-   "price": 50.0,
-   "source": "bibliotek.kk.dk",
-   "lat": 55.646783,
-   "lon": 12.529608
   },
   {
    "id": "lib:050e8c24-614c-40c6-9f66-29c0e7079be9",
@@ -665,6 +647,25 @@
    "lon": 12.543715
   },
   {
+   "id": "lib:da6560d1-66d4-4ce4-b1fa-17c14e5c6e1e",
+   "title": "Radionauterne live - Det mindste og det største",
+   "description": "Kom med når Radionauterne inviterer alle nysgerrige børn på opdagelsesrejse fra det mindste til det STØRSTE. For børn fra 4-8 år og deres voksne.",
+   "url": "https://bibliotek.kk.dk/osterbro-bibliotek/arrangementer/born-og-unge/radionauterne-live-det-mindste-og-det-storste",
+   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/Kopi%20af%20Radionauterne_Det%20st%C3%B8rste%20og%20det%20mindste_web%20%282%29.png?h=00f78bc0&itok=22Vc4KES",
+   "start": "2027-01-30T11:00:00+01:00",
+   "end": "2027-01-30T12:00:00+01:00",
+   "all_day": false,
+   "venue": "Østerbro Bibliotek",
+   "address": "Dag Hammarskjölds Allé 19, 2100 København Ø",
+   "city": "copenhagen",
+   "min_age": 3,
+   "max_age": 9,
+   "price": 25.0,
+   "source": "bibliotek.kk.dk",
+   "lat": 55.694573,
+   "lon": 12.581745
+  },
+  {
    "id": "lib:5af937f8-df8f-4f18-8264-18c2e999e2ad",
    "title": "Tweens n' trends: Hør om 'Malle og det forvirrede hjerte' og kom med til danseworkshop",
    "description": "Kom med når Malle Riemer besøger Hovedbiblioteket",
@@ -683,23 +684,23 @@
    "lon": 12.573653
   },
   {
-   "id": "lib:da6560d1-66d4-4ce4-b1fa-17c14e5c6e1e",
-   "title": "Radionauterne live - Det mindste og det største",
-   "description": "Kom med når Radionauterne inviterer alle nysgerrige børn på opdagelsesrejse fra det mindste til det STØRSTE. For børn fra 4-8 år og deres voksne.",
-   "url": "https://bibliotek.kk.dk/osterbro-bibliotek/arrangementer/born-og-unge/radionauterne-live-det-mindste-og-det-storste",
-   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/Kopi%20af%20Radionauterne_Det%20st%C3%B8rste%20og%20det%20mindste_web%20%282%29.png?h=00f78bc0&itok=22Vc4KES",
+   "id": "lib:849503bc-3f19-460e-b4f7-6bbe4e75be91",
+   "title": "Det meget, meget, MEGET farlige monster",
+   "description": "Workshop med illustrator Charlotte Pardi",
+   "url": "https://bibliotek.kk.dk/orestad-bibliotek/arrangementer/born-og-unge/det-meget-meget-meget-farlige-monster",
+   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/Det%20meget%20farlige%20monster%20Charlotte%20Pardi%20%281%29.png?h=ec041e41&itok=ylQEL5_F",
    "start": "2027-01-30T11:00:00+01:00",
    "end": "2027-01-30T12:00:00+01:00",
    "all_day": false,
-   "venue": "Østerbro Bibliotek",
-   "address": "Dag Hammarskjölds Allé 19, 2100 København Ø",
+   "venue": "Ørestad Bibliotek",
+   "address": "Arne Jacobsens Allé 19, 2300 København S",
    "city": "copenhagen",
-   "min_age": 3,
+   "min_age": 6,
    "max_age": 9,
-   "price": 25.0,
+   "price": 30.0,
    "source": "bibliotek.kk.dk",
-   "lat": 55.694573,
-   "lon": 12.581745
+   "lat": 55.631286,
+   "lon": 12.580964
   },
   {
    "id": "lib:f01676bb-4c67-4bad-8c76-3362f3d39745",
@@ -878,25 +879,6 @@
    "lon": 12.543715
   },
   {
-   "id": "lib:b728ad80-47e0-458a-8648-f5bba0fd8b0a",
-   "title": "Lørdagsrytmik 2-4 år",
-   "description": "Syng, dans og leg jer gennem en hyggelig lørdag med rytmik for børn på 2-4 år og deres voksne. I selskab med rytmikpædagog Daggrós får I en sanselig stund med musik, bevægelse og nærvær.",
-   "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lordagsrytmik-2-4-ar/2027-02-06",
-   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/L%C3%B8rdagsrytmik.%20Rytmik%202026.png?h=ae1281eb&itok=aWIx_uJo",
-   "start": "2027-02-06T10:30:00+01:00",
-   "end": "2027-02-06T11:30:00+01:00",
-   "all_day": false,
-   "venue": "Vesterbro Bibliotek og Kulturhus",
-   "address": "Lyrskovgade 4, 1758 København V",
-   "city": "copenhagen",
-   "min_age": 2,
-   "max_age": 5,
-   "price": 60.0,
-   "source": "bibliotek.kk.dk",
-   "lat": 55.667827,
-   "lon": 12.543715
-  },
-  {
    "id": "lib:d5de4924-79ed-40f8-883b-8115c515a769",
    "title": "Lørdagsrytmik 3-6 år",
    "description": "Kom og vær med til musikalsk legestue for børn mellem 3-6 år med Jane Okine.",
@@ -914,6 +896,25 @@
    "source": "bibliotek.kk.dk",
    "lat": 55.646783,
    "lon": 12.529608
+  },
+  {
+   "id": "lib:b728ad80-47e0-458a-8648-f5bba0fd8b0a",
+   "title": "Lørdagsrytmik 2-4 år",
+   "description": "Syng, dans og leg jer gennem en hyggelig lørdag med rytmik for børn på 2-4 år og deres voksne. I selskab med rytmikpædagog Daggrós får I en sanselig stund med musik, bevægelse og nærvær.",
+   "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lordagsrytmik-2-4-ar/2027-02-06",
+   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/L%C3%B8rdagsrytmik.%20Rytmik%202026.png?h=ae1281eb&itok=aWIx_uJo",
+   "start": "2027-02-06T10:30:00+01:00",
+   "end": "2027-02-06T11:30:00+01:00",
+   "all_day": false,
+   "venue": "Vesterbro Bibliotek og Kulturhus",
+   "address": "Lyrskovgade 4, 1758 København V",
+   "city": "copenhagen",
+   "min_age": 2,
+   "max_age": 5,
+   "price": 60.0,
+   "source": "bibliotek.kk.dk",
+   "lat": 55.667827,
+   "lon": 12.543715
   },
   {
    "id": "lib:f1160c1f-f7c1-4b51-bd96-dd70f58a2e0d",
@@ -1280,25 +1281,6 @@
    "lon": 12.543715
   },
   {
-   "id": "lib:aaf47231-cfef-4df4-a80e-301b986c7ecd",
-   "title": "Lørdagsrytmik 1½-3 år",
-   "description": "Kom og vær med til musikalsk legestue for børn mellem 1½ - 3 år med Lotte Tænner.",
-   "url": "https://bibliotek.kk.dk/sydhavnens-bibliotek/arrangementer/musik/lordagsrytmik-1-1/2-3-ar/2027-02-27",
-   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/L%C3%B8rdagsrytmikskabelon%20i%20tre%20formater.png?h=d1cb525d&itok=SB0axJVl",
-   "start": "2027-02-27T10:30:00+01:00",
-   "end": "2027-02-27T11:15:00+01:00",
-   "all_day": false,
-   "venue": "Sydhavnens Bibliotek",
-   "address": "Wagnersvej 19, 2450 København SV",
-   "city": "copenhagen",
-   "min_age": 0,
-   "max_age": 5,
-   "price": 50.0,
-   "source": "bibliotek.kk.dk",
-   "lat": 55.646783,
-   "lon": 12.529608
-  },
-  {
    "id": "lib:66c9b76f-69d9-4833-a1c3-44b7e6f69329",
    "title": "Lørdagsrytmik 2-4 år",
    "description": "Syng, dans og leg jer gennem en hyggelig lørdag med rytmik for børn på 2-4 år og deres voksne. I selskab med rytmikpædagog Daggrós får I en sanselig stund med musik, bevægelse og nærvær.",
@@ -1316,6 +1298,25 @@
    "source": "bibliotek.kk.dk",
    "lat": 55.667827,
    "lon": 12.543715
+  },
+  {
+   "id": "lib:aaf47231-cfef-4df4-a80e-301b986c7ecd",
+   "title": "Lørdagsrytmik 1½-3 år",
+   "description": "Kom og vær med til musikalsk legestue for børn mellem 1½ - 3 år med Lotte Tænner.",
+   "url": "https://bibliotek.kk.dk/sydhavnens-bibliotek/arrangementer/musik/lordagsrytmik-1-1/2-3-ar/2027-02-27",
+   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/L%C3%B8rdagsrytmikskabelon%20i%20tre%20formater.png?h=d1cb525d&itok=SB0axJVl",
+   "start": "2027-02-27T10:30:00+01:00",
+   "end": "2027-02-27T11:15:00+01:00",
+   "all_day": false,
+   "venue": "Sydhavnens Bibliotek",
+   "address": "Wagnersvej 19, 2450 København SV",
+   "city": "copenhagen",
+   "min_age": 0,
+   "max_age": 5,
+   "price": 50.0,
+   "source": "bibliotek.kk.dk",
+   "lat": 55.646783,
+   "lon": 12.529608
   },
   {
    "id": "lib:2f970366-863c-4293-8143-1e15a3712c08",
@@ -1400,23 +1401,6 @@
    "source": "bibliotek.kk.dk",
    "lat": 55.715583,
    "lon": 12.568404
-  },
-  {
-   "id": "lib:a5862fd2-1fd0-49cf-acb3-2dde9a7ccb37",
-   "title": "Nytårs-porcelænskunst på Bavnehøj for hele familien",
-   "description": "I dag kan man tegne på et krus/slikskål eller andet porcelæn.",
-   "url": "https://www.aakb.dk/bavnehoj-bibliotek/arrangementer/kreativitet/nytars-porcelaenskunst-pa-bavnehoj-hele-familien-0",
-   "image": "https://www.aakb.dk/sites/default/files/styles/list_teaser_4_3/public/2026-07/porcel%C3%A6n%204.jpeg?h=ea95bb15&itok=_Y7RHR8j",
-   "start": "2026-12-30T11:00:00+01:00",
-   "end": "2026-12-30T13:00:00+01:00",
-   "all_day": false,
-   "venue": "Bavnehøj Bibliotek",
-   "address": "Koltvej 19, 8361 Hasselager",
-   "city": "aarhus",
-   "price": 0.0,
-   "source": "www.aakb.dk",
-   "lat": 56.10659,
-   "lon": 10.095978
   },
   {
    "id": "lib:e71b8ffa-29d0-4f87-837c-be089ae66718",
@@ -1597,6 +1581,23 @@
    "lon": 10.135891
   },
   {
+   "id": "lib:312161be-2bd6-494c-afe2-0835514c2807",
+   "title": "Lektiecafé for børn og unge",
+   "description": "Har du brug for hjælp til dine lektier? Lektiecaféen på Lystrup Bibliotek er åben hver torsdag.",
+   "url": "https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-born-og-unge-41",
+   "image": "https://www.aakb.dk/sites/default/files/styles/list_teaser_4_3/public/2026-04/Billede%20til%20hjemmeside.jpg?h=eb901320&itok=LWbXmStv",
+   "start": "2027-01-14T16:00:00+01:00",
+   "end": "2027-01-14T17:30:00+01:00",
+   "all_day": false,
+   "venue": "Lystrup Bibliotek",
+   "address": "Bystævnet 4B, 8520 Lystrup",
+   "city": "aarhus",
+   "price": 0.0,
+   "source": "www.aakb.dk",
+   "lat": 56.234347,
+   "lon": 10.228018
+  },
+  {
    "id": "lib:829cf592-f7aa-485e-8642-0b90f2d3dca7",
    "title": "Digital Leg for Børn og Familier",
    "description": "Kom og leg med digital teknologi!",
@@ -1614,23 +1615,6 @@
    "source": "www.aakb.dk",
    "lat": 56.153436,
    "lon": 10.213776
-  },
-  {
-   "id": "lib:312161be-2bd6-494c-afe2-0835514c2807",
-   "title": "Lektiecafé for børn og unge",
-   "description": "Har du brug for hjælp til dine lektier? Lektiecaféen på Lystrup Bibliotek er åben hver torsdag.",
-   "url": "https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-born-og-unge-41",
-   "image": "https://www.aakb.dk/sites/default/files/styles/list_teaser_4_3/public/2026-04/Billede%20til%20hjemmeside.jpg?h=eb901320&itok=LWbXmStv",
-   "start": "2027-01-14T16:00:00+01:00",
-   "end": "2027-01-14T17:30:00+01:00",
-   "all_day": false,
-   "venue": "Lystrup Bibliotek",
-   "address": "Bystævnet 4B, 8520 Lystrup",
-   "city": "aarhus",
-   "price": 0.0,
-   "source": "www.aakb.dk",
-   "lat": 56.234347,
-   "lon": 10.228018
   },
   {
    "id": "lib:1764ac2e-ca96-4378-9e33-f8b086d64fae",
@@ -1684,23 +1668,6 @@
    "lon": 10.135891
   },
   {
-   "id": "lib:70e8a492-0e26-4593-a03f-9252766d2dbc",
-   "title": "Lektiecafé for børn og unge",
-   "description": "Har du brug for hjælp til dine lektier? Lektiecaféen på Lystrup Bibliotek er åben hver torsdag.",
-   "url": "https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-born-og-unge-43",
-   "image": "https://www.aakb.dk/sites/default/files/styles/list_teaser_4_3/public/2026-04/Billede%20til%20hjemmeside.jpg?h=eb901320&itok=LWbXmStv",
-   "start": "2027-01-21T16:00:00+01:00",
-   "end": "2027-01-21T17:30:00+01:00",
-   "all_day": false,
-   "venue": "Lystrup Bibliotek",
-   "address": "Bystævnet 4B, 8520 Lystrup",
-   "city": "aarhus",
-   "price": 0.0,
-   "source": "www.aakb.dk",
-   "lat": 56.234347,
-   "lon": 10.228018
-  },
-  {
    "id": "lib:5c8d2b9e-7711-4bae-bbe1-124db591aad9",
    "title": "Digital Leg for Børn og Familier",
    "description": "Kom og leg med digital teknologi!",
@@ -1718,6 +1685,23 @@
    "source": "www.aakb.dk",
    "lat": 56.153436,
    "lon": 10.213776
+  },
+  {
+   "id": "lib:70e8a492-0e26-4593-a03f-9252766d2dbc",
+   "title": "Lektiecafé for børn og unge",
+   "description": "Har du brug for hjælp til dine lektier? Lektiecaféen på Lystrup Bibliotek er åben hver torsdag.",
+   "url": "https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-born-og-unge-43",
+   "image": "https://www.aakb.dk/sites/default/files/styles/list_teaser_4_3/public/2026-04/Billede%20til%20hjemmeside.jpg?h=eb901320&itok=LWbXmStv",
+   "start": "2027-01-21T16:00:00+01:00",
+   "end": "2027-01-21T17:30:00+01:00",
+   "all_day": false,
+   "venue": "Lystrup Bibliotek",
+   "address": "Bystævnet 4B, 8520 Lystrup",
+   "city": "aarhus",
+   "price": 0.0,
+   "source": "www.aakb.dk",
+   "lat": 56.234347,
+   "lon": 10.228018
   },
   {
    "id": "lib:c8f7ae47-6bfd-4573-8d5e-d0c47801de48",
@@ -1788,6 +1772,23 @@
    "lon": 10.223497
   },
   {
+   "id": "lib:3fdfe03e-8477-4e33-ab24-82e72f0fa4ba",
+   "title": "Lektiecafé for børn og unge",
+   "description": "Har du brug for hjælp til dine lektier? Lektiecaféen på Lystrup Bibliotek er åben hver torsdag.",
+   "url": "https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-born-og-unge-45",
+   "image": "https://www.aakb.dk/sites/default/files/styles/list_teaser_4_3/public/2026-04/Billede%20til%20hjemmeside.jpg?h=eb901320&itok=LWbXmStv",
+   "start": "2027-01-28T16:00:00+01:00",
+   "end": "2027-01-28T17:30:00+01:00",
+   "all_day": false,
+   "venue": "Lystrup Bibliotek",
+   "address": "Bystævnet 4B, 8520 Lystrup",
+   "city": "aarhus",
+   "price": 0.0,
+   "source": "www.aakb.dk",
+   "lat": 56.234347,
+   "lon": 10.228018
+  },
+  {
    "id": "lib:28acb81c-45a3-4b86-9a7e-1d947a891292",
    "title": "Digital Leg for Børn og Familier",
    "description": "Kom og leg med digital teknologi!",
@@ -1805,23 +1806,6 @@
    "source": "www.aakb.dk",
    "lat": 56.153436,
    "lon": 10.213776
-  },
-  {
-   "id": "lib:3fdfe03e-8477-4e33-ab24-82e72f0fa4ba",
-   "title": "Lektiecafé for børn og unge",
-   "description": "Har du brug for hjælp til dine lektier? Lektiecaféen på Lystrup Bibliotek er åben hver torsdag.",
-   "url": "https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-born-og-unge-45",
-   "image": "https://www.aakb.dk/sites/default/files/styles/list_teaser_4_3/public/2026-04/Billede%20til%20hjemmeside.jpg?h=eb901320&itok=LWbXmStv",
-   "start": "2027-01-28T16:00:00+01:00",
-   "end": "2027-01-28T17:30:00+01:00",
-   "all_day": false,
-   "venue": "Lystrup Bibliotek",
-   "address": "Bystævnet 4B, 8520 Lystrup",
-   "city": "aarhus",
-   "price": 0.0,
-   "source": "www.aakb.dk",
-   "lat": 56.234347,
-   "lon": 10.228018
   },
   {
    "id": "lib:8fccc275-0dad-4802-ba31-b5936d29d25d",
@@ -2019,23 +2003,6 @@
    "lon": 10.213776
   },
   {
-   "id": "lib:d722da1c-2f2b-4f49-83d9-98a93b08cda9",
-   "title": "Lektiecafé for børn og unge",
-   "description": "Har du brug for hjælp til dine lektier? Lektiecaféen på Lystrup Bibliotek er åben hver torsdag.",
-   "url": "https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-born-og-unge-49",
-   "image": "https://www.aakb.dk/sites/default/files/styles/list_teaser_4_3/public/2026-04/Billede%20til%20hjemmeside.jpg?h=eb901320&itok=LWbXmStv",
-   "start": "2027-02-11T16:00:00+01:00",
-   "end": "2027-02-11T17:30:00+01:00",
-   "all_day": false,
-   "venue": "Lystrup Bibliotek",
-   "address": "Bystævnet 4B, 8520 Lystrup",
-   "city": "aarhus",
-   "price": 0.0,
-   "source": "www.aakb.dk",
-   "lat": 56.234347,
-   "lon": 10.228018
-  },
-  {
    "id": "lib:3ac89120-2d58-47ec-abbc-20d4ee6bb035",
    "title": "Digital Leg for Børn og Familier",
    "description": "Kom og leg med digital teknologi!",
@@ -2053,6 +2020,23 @@
    "source": "www.aakb.dk",
    "lat": 56.153436,
    "lon": 10.213776
+  },
+  {
+   "id": "lib:d722da1c-2f2b-4f49-83d9-98a93b08cda9",
+   "title": "Lektiecafé for børn og unge",
+   "description": "Har du brug for hjælp til dine lektier? Lektiecaféen på Lystrup Bibliotek er åben hver torsdag.",
+   "url": "https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-born-og-unge-49",
+   "image": "https://www.aakb.dk/sites/default/files/styles/list_teaser_4_3/public/2026-04/Billede%20til%20hjemmeside.jpg?h=eb901320&itok=LWbXmStv",
+   "start": "2027-02-11T16:00:00+01:00",
+   "end": "2027-02-11T17:30:00+01:00",
+   "all_day": false,
+   "venue": "Lystrup Bibliotek",
+   "address": "Bystævnet 4B, 8520 Lystrup",
+   "city": "aarhus",
+   "price": 0.0,
+   "source": "www.aakb.dk",
+   "lat": 56.234347,
+   "lon": 10.228018
   },
   {
    "id": "lib:b7a78035-1094-4579-bd67-31baf13173e6",
@@ -2211,6 +2195,23 @@
    "lon": 10.213776
   },
   {
+   "id": "lib:2121dacf-8ba4-4554-85cd-084c5f2496fd",
+   "title": "Lektiecafé for børn og unge",
+   "description": "Har du brug for hjælp til dine lektier? Lektiecaféen på Lystrup Bibliotek er åben hver torsdag.",
+   "url": "https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-born-og-unge-51",
+   "image": "https://www.aakb.dk/sites/default/files/styles/list_teaser_4_3/public/2026-04/Billede%20til%20hjemmeside.jpg?h=eb901320&itok=LWbXmStv",
+   "start": "2027-02-25T16:00:00+01:00",
+   "end": "2027-02-25T17:30:00+01:00",
+   "all_day": false,
+   "venue": "Lystrup Bibliotek",
+   "address": "Bystævnet 4B, 8520 Lystrup",
+   "city": "aarhus",
+   "price": 0.0,
+   "source": "www.aakb.dk",
+   "lat": 56.234347,
+   "lon": 10.228018
+  },
+  {
    "id": "lib:d6ebdb0d-2bac-4707-898f-d9a30a5072db",
    "title": "Digital Leg for Børn og Familier",
    "description": "Kom og leg med digital teknologi!",
@@ -2228,23 +2229,6 @@
    "source": "www.aakb.dk",
    "lat": 56.153436,
    "lon": 10.213776
-  },
-  {
-   "id": "lib:2121dacf-8ba4-4554-85cd-084c5f2496fd",
-   "title": "Lektiecafé for børn og unge",
-   "description": "Har du brug for hjælp til dine lektier? Lektiecaféen på Lystrup Bibliotek er åben hver torsdag.",
-   "url": "https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-born-og-unge-51",
-   "image": "https://www.aakb.dk/sites/default/files/styles/list_teaser_4_3/public/2026-04/Billede%20til%20hjemmeside.jpg?h=eb901320&itok=LWbXmStv",
-   "start": "2027-02-25T16:00:00+01:00",
-   "end": "2027-02-25T17:30:00+01:00",
-   "all_day": false,
-   "venue": "Lystrup Bibliotek",
-   "address": "Bystævnet 4B, 8520 Lystrup",
-   "city": "aarhus",
-   "price": 0.0,
-   "source": "www.aakb.dk",
-   "lat": 56.234347,
-   "lon": 10.228018
   },
   {
    "id": "lib:f238ae7d-fe40-4c16-a326-fd02f9f18cfd",
@@ -2749,6 +2733,25 @@
    "lon": 10.135891
   },
   {
+   "id": "lib:8e9f73e7-cc4e-45e2-9995-04574048fec1",
+   "title": "Digital Leg for Børn og Familier",
+   "description": "Kom og leg med digital teknologi!",
+   "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-04-29",
+   "image": "https://www.aakb.dk/sites/default/files/styles/list_teaser_4_3/public/2024-11/Digital%20Leg.jpg?h=5de23536&itok=ZXJ4mQcC",
+   "start": "2027-04-29T16:00:00+02:00",
+   "end": "2027-04-29T17:30:00+02:00",
+   "all_day": false,
+   "venue": "Hovedbiblioteket",
+   "address": "Hack Kampmanns Plads 2, 8000 Aarhus C",
+   "city": "aarhus",
+   "min_age": 3,
+   "max_age": 12,
+   "price": 0.0,
+   "source": "www.aakb.dk",
+   "lat": 56.153436,
+   "lon": 10.213776
+  },
+  {
    "id": "lib:a0cf7db4-f018-4056-a103-9cdc966ca01f",
    "title": "Tegnestation: Livret",
    "description": "Børnebiblioteket laver en tegnestation, hvor du kan slippe fantasien løs indenfor et tema som skifter hver måned. Når du er færdig med din tegning, kan du vælge at udstille den i biblioteksrummet.",
@@ -2799,24 +2802,6 @@
    "lon": 10.388347
   },
   {
-   "id": "lib:8f0ce245-128a-4d2a-af85-6e5fc73d1cb6",
-   "title": "KREAtid Fastelavnsværksted",
-   "description": "Lav pynt til fastelavn i vores selvkørende værksted i vores åbningstid.",
-   "url": "https://www.odensebib.dk/vollsmose-bibliotek/arrangementer/born-og-unge/born/kreatid-fastelavnsvaerksted",
-   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/KREAFastelavnHP.jpg?h=84071268&itok=U2VB5g8R",
-   "start": "2027-01-18T00:00:00+01:00",
-   "end": "2027-02-06T23:59:59+01:00",
-   "all_day": true,
-   "venue": "Vollsmose Bibliotek",
-   "address": "Risingsvej 122, 5240 Odense NØ",
-   "city": "odense",
-   "min_age": 6,
-   "max_age": 12,
-   "source": "www.odensebib.dk",
-   "lat": 55.406948,
-   "lon": 10.438174
-  },
-  {
    "id": "lib:853d29ba-ccf8-4058-95c3-6f0fff6ad35b",
    "title": "Fastelavnsbyttebiks",
    "description": "Byt til \"nyt\" på Vollsmose Bibliotek i vores åbningstid.",
@@ -2830,6 +2815,24 @@
    "city": "odense",
    "min_age": 0,
    "max_age": 7,
+   "source": "www.odensebib.dk",
+   "lat": 55.406948,
+   "lon": 10.438174
+  },
+  {
+   "id": "lib:8f0ce245-128a-4d2a-af85-6e5fc73d1cb6",
+   "title": "KREAtid Fastelavnsværksted",
+   "description": "Lav pynt til fastelavn i vores selvkørende værksted i vores åbningstid.",
+   "url": "https://www.odensebib.dk/vollsmose-bibliotek/arrangementer/born-og-unge/born/kreatid-fastelavnsvaerksted",
+   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/KREAFastelavnHP.jpg?h=84071268&itok=U2VB5g8R",
+   "start": "2027-01-18T00:00:00+01:00",
+   "end": "2027-02-06T23:59:59+01:00",
+   "all_day": true,
+   "venue": "Vollsmose Bibliotek",
+   "address": "Risingsvej 122, 5240 Odense NØ",
+   "city": "odense",
+   "min_age": 6,
+   "max_age": 12,
    "source": "www.odensebib.dk",
    "lat": 55.406948,
    "lon": 10.438174
@@ -3049,6 +3052,25 @@
    "lon": 10.373514
   },
   {
+   "id": "lib:c52a4148-afa9-4a97-a85d-c6cb4d752f79",
+   "title": "Kamishibai: Fortælleteater for børn (for 2-3-årige)",
+   "description": "Kamishibai er en gammel japansk fortælletradition, hvor vi læser en billedbog højt, mens billederne fra bogen trækkes igennem et fint fortælleteater.",
+   "url": "https://www.odensebib.dk/hovedbiblioteket/arrangementer/born-og-unge/born/kamishibai-fortaelleteater-born-2-3-arige-0",
+   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/Design%20uden%20navn%20%283%29.png?h=125a58ae&itok=4tPwzWlr",
+   "start": "2027-02-09T10:00:00+01:00",
+   "end": "2027-02-09T10:30:00+01:00",
+   "all_day": false,
+   "venue": "Hovedbiblioteket",
+   "address": "Østre Stationsvej 15, 5000 Odense C",
+   "city": "odense",
+   "min_age": 2,
+   "max_age": 3,
+   "price": 0.0,
+   "source": "www.odensebib.dk",
+   "lat": 55.401194,
+   "lon": 10.388347
+  },
+  {
    "id": "lib:2fbb6e66-d74d-4127-a1c1-bff677c504ee",
    "title": "Pandekagedagen på Vollsmose Bibliotek",
    "description": "Meld dig til Pandekagedagen på Vollsmose Bibliotek",
@@ -3084,25 +3106,6 @@
    "source": "www.odensebib.dk",
    "lat": 55.410081,
    "lon": 10.336398
-  },
-  {
-   "id": "lib:c52a4148-afa9-4a97-a85d-c6cb4d752f79",
-   "title": "Kamishibai: Fortælleteater for børn (for 2-3-årige)",
-   "description": "Kamishibai er en gammel japansk fortælletradition, hvor vi læser en billedbog højt, mens billederne fra bogen trækkes igennem et fint fortælleteater.",
-   "url": "https://www.odensebib.dk/hovedbiblioteket/arrangementer/born-og-unge/born/kamishibai-fortaelleteater-born-2-3-arige-0",
-   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/Design%20uden%20navn%20%283%29.png?h=125a58ae&itok=4tPwzWlr",
-   "start": "2027-02-09T10:00:00+01:00",
-   "end": "2027-02-09T10:30:00+01:00",
-   "all_day": false,
-   "venue": "Hovedbiblioteket",
-   "address": "Østre Stationsvej 15, 5000 Odense C",
-   "city": "odense",
-   "min_age": 2,
-   "max_age": 3,
-   "price": 0.0,
-   "source": "www.odensebib.dk",
-   "lat": 55.401194,
-   "lon": 10.388347
   },
   {
    "id": "lib:e03737a6-049a-49b7-b8b8-b36474523b5c",
@@ -3196,24 +3199,6 @@
    "lon": 10.336398
   },
   {
-   "id": "lib:62dd3558-4c9c-4c83-aa05-d5f114c25c21",
-   "title": "Vinterkryds med dyr - vinterferie på Tarup Bibliotek",
-   "description": "Kom og løs en vinterkryds med dyr - og få en lille præmier!",
-   "url": "https://www.odensebib.dk/tarup-bibliotek/arrangementer/born-og-unge/born/vinterkryds-med-dyr-vinterferie-pa-tarup-1",
-   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/27%20Vinterkryds%20.png?h=54fea91b&itok=Zp5WuHMf",
-   "start": "2027-02-16T10:00:00+01:00",
-   "end": "2027-02-16T16:00:00+01:00",
-   "all_day": false,
-   "venue": "Tarup Bibliotek",
-   "address": "Rugvang 40, 5210 Odense NV",
-   "city": "odense",
-   "min_age": 4,
-   "max_age": 12,
-   "source": "www.odensebib.dk",
-   "lat": 55.410081,
-   "lon": 10.336398
-  },
-  {
    "id": "lib:c39591a5-cead-4a5d-a8ad-7819dff42b0e",
    "title": "Lyt med lyd: Musikalsk højtlæsning (for de 1-3-årige)",
    "description": "Hvilke lyde laver en bog? Kom til en særlig højtlæsning, hvor en børnebibliotekar læser en billedbog op, mens en musiker improviserer musik til oplæsningen.",
@@ -3231,6 +3216,24 @@
    "source": "www.odensebib.dk",
    "lat": 55.401194,
    "lon": 10.388347
+  },
+  {
+   "id": "lib:62dd3558-4c9c-4c83-aa05-d5f114c25c21",
+   "title": "Vinterkryds med dyr - vinterferie på Tarup Bibliotek",
+   "description": "Kom og løs en vinterkryds med dyr - og få en lille præmier!",
+   "url": "https://www.odensebib.dk/tarup-bibliotek/arrangementer/born-og-unge/born/vinterkryds-med-dyr-vinterferie-pa-tarup-1",
+   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/27%20Vinterkryds%20.png?h=54fea91b&itok=Zp5WuHMf",
+   "start": "2027-02-16T10:00:00+01:00",
+   "end": "2027-02-16T16:00:00+01:00",
+   "all_day": false,
+   "venue": "Tarup Bibliotek",
+   "address": "Rugvang 40, 5210 Odense NV",
+   "city": "odense",
+   "min_age": 4,
+   "max_age": 12,
+   "source": "www.odensebib.dk",
+   "lat": 55.410081,
+   "lon": 10.336398
   },
   {
    "id": "lib:e019631c-d8f9-4573-93aa-51973215e89b",
@@ -3356,6 +3359,23 @@
    "lon": 10.388347
   },
   {
+   "id": "lib:0cdc2508-a913-4226-ab8c-b02c0b316f83",
+   "title": "Film for de mindste",
+   "description": "Kom og se med når Vollsmose Bibliotek viser film for de mindste, hvor der er plads til at se og opleve filmene sammen.",
+   "url": "https://www.odensebib.dk/vollsmose-bibliotek/arrangementer/born-og-unge/born/film-de-mindste-17",
+   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/FILM%20FOR%20DE%20MINDSTE%20%283%29.png?h=c0e72d5f&itok=PnsnsHzS",
+   "start": "2027-02-24T09:30:00+01:00",
+   "end": "2027-02-24T10:00:00+01:00",
+   "all_day": false,
+   "venue": "Vollsmose Bibliotek",
+   "address": "Risingsvej 122, 5240 Odense NØ",
+   "city": "odense",
+   "price": 0.0,
+   "source": "www.odensebib.dk",
+   "lat": 55.406948,
+   "lon": 10.438174
+  },
+  {
    "id": "lib:bdad3f5a-3aff-473b-b566-35927e43885a",
    "title": "Film for de mindste om gode venner - på Tarup Bibliotek",
    "description": "Kom og se små, korte film for de mindste om gode venner på Tarup Bibliotek",
@@ -3373,23 +3393,6 @@
    "source": "www.odensebib.dk",
    "lat": 55.410081,
    "lon": 10.336398
-  },
-  {
-   "id": "lib:0cdc2508-a913-4226-ab8c-b02c0b316f83",
-   "title": "Film for de mindste",
-   "description": "Kom og se med når Vollsmose Bibliotek viser film for de mindste, hvor der er plads til at se og opleve filmene sammen.",
-   "url": "https://www.odensebib.dk/vollsmose-bibliotek/arrangementer/born-og-unge/born/film-de-mindste-17",
-   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/FILM%20FOR%20DE%20MINDSTE%20%283%29.png?h=c0e72d5f&itok=PnsnsHzS",
-   "start": "2027-02-24T09:30:00+01:00",
-   "end": "2027-02-24T10:00:00+01:00",
-   "all_day": false,
-   "venue": "Vollsmose Bibliotek",
-   "address": "Risingsvej 122, 5240 Odense NØ",
-   "city": "odense",
-   "price": 0.0,
-   "source": "www.odensebib.dk",
-   "lat": 55.406948,
-   "lon": 10.438174
   },
   {
    "id": "lib:bc06ad9a-a752-492d-a415-60d4695579e5",
@@ -3467,23 +3470,6 @@
    "lon": 10.373514
   },
   {
-   "id": "lib:870f11c4-cfd8-405f-9c8b-dec61819f7ef",
-   "title": "Børneteater: Godnat Alfons Åberg",
-   "description": "Alfons kan ikke sove og Far gør alt, hvad han kan for at imødekomme sin søns ønsker. Kom med ind i Gunilla Bergstrøms finurlige univers i denne dramatiserede oplæsning med Linda Elvira som oplæser og Alfons’ ikoniske far, der giver de helt små en blid indføring i det at gå i teatret.",
-   "url": "https://www.odensebib.dk/hovedbiblioteket/arrangementer/born-og-unge/born/borneteater-godnat-alfons-aberg-0",
-   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/godnat-alfons-aaberg2200.jpg?h=7fd46420&itok=BrtP9Jbw",
-   "start": "2027-02-27T10:30:00+01:00",
-   "end": "2027-02-27T11:15:00+01:00",
-   "all_day": false,
-   "venue": "Hovedbiblioteket",
-   "address": "Østre Stationsvej 15, 5000 Odense C",
-   "city": "odense",
-   "price": 0.0,
-   "source": "www.odensebib.dk",
-   "lat": 55.401194,
-   "lon": 10.388347
-  },
-  {
    "id": "lib:d5911f0c-4fcb-46d1-b28f-4daf2e56a98b",
    "title": "Lær med Odense ZOO - på Vollsmose Bibliotek",
    "description": "Kunne du tænke dig at vide alt om dyr? Så kom og mød ZOO-guiden!",
@@ -3500,6 +3486,23 @@
    "source": "www.odensebib.dk",
    "lat": 55.406948,
    "lon": 10.438174
+  },
+  {
+   "id": "lib:870f11c4-cfd8-405f-9c8b-dec61819f7ef",
+   "title": "Børneteater: Godnat Alfons Åberg",
+   "description": "Alfons kan ikke sove og Far gør alt, hvad han kan for at imødekomme sin søns ønsker. Kom med ind i Gunilla Bergstrøms finurlige univers i denne dramatiserede oplæsning med Linda Elvira som oplæser og Alfons’ ikoniske far, der giver de helt små en blid indføring i det at gå i teatret.",
+   "url": "https://www.odensebib.dk/hovedbiblioteket/arrangementer/born-og-unge/born/borneteater-godnat-alfons-aberg-0",
+   "image": "https://www.odensebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/godnat-alfons-aaberg2200.jpg?h=7fd46420&itok=BrtP9Jbw",
+   "start": "2027-02-27T10:30:00+01:00",
+   "end": "2027-02-27T11:15:00+01:00",
+   "all_day": false,
+   "venue": "Hovedbiblioteket",
+   "address": "Østre Stationsvej 15, 5000 Odense C",
+   "city": "odense",
+   "price": 0.0,
+   "source": "www.odensebib.dk",
+   "lat": 55.401194,
+   "lon": 10.388347
   },
   {
    "id": "lib:125fcb9c-b562-440b-b9ba-57326535eda0",
@@ -5104,22 +5107,6 @@
    "lon": 10.040943
   },
   {
-   "id": "lib:0a75dc3e-3b64-4cb0-87ba-01a58e94fb23",
-   "title": "Byttestation for legetøj",
-   "description": "Frem til nytår har du mulighed for at bytte legetøj til diverse pakker",
-   "url": "https://koldingbib.dk/kolding-bibliotek/arrangementer/born/byttestation-legetoj",
-   "image": "https://koldingbib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-11/Byttestation%20-%20hjemmeside%20%281%29.png?h=8637822a&itok=xxBTMA1W",
-   "start": "2026-11-16T08:00:00+01:00",
-   "end": "2026-12-30T21:00:00+01:00",
-   "all_day": false,
-   "venue": "Kolding Bibliotek",
-   "address": "Slotssøvejen 4, 6000 Kolding",
-   "city": "kolding",
-   "source": "koldingbib.dk",
-   "lat": 55.491429,
-   "lon": 9.480164
-  },
-  {
    "id": "lib:4bd46747-10cd-46b8-8049-385c2b2227e1",
    "title": "Minikrea",
    "description": "Kreativ hygge for børnefamilier",
@@ -6137,25 +6124,6 @@
    "lon": 9.65423
   },
   {
-   "id": "lib:661f1a21-fda6-482c-831f-9e8b47ea642c",
-   "title": "Film for børn",
-   "description": "Vi hygger i vores minibiograf",
-   "url": "https://www.roskildebib.dk/kreativt-hus-born/arrangementer/born/film-born/2026-12-30-0",
-   "image": "https://www.roskildebib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/tigre%20og%20tatoveringer.jpg?h=e3833335&itok=2kbd-zdQ",
-   "start": "2026-12-30T12:00:00+01:00",
-   "end": "2026-12-30T12:42:00+01:00",
-   "all_day": false,
-   "venue": "Kreativt hus for børn",
-   "address": "Algade 31, 4000 Roskilde",
-   "city": "roskilde",
-   "min_age": 6,
-   "max_age": 12,
-   "price": 0.0,
-   "source": "www.roskildebib.dk",
-   "lat": 55.641162,
-   "lon": 12.086088
-  },
-  {
    "id": "lib:fca0ce59-b6aa-4f12-b61d-fb90a6c21f70",
    "title": "Leg og snak for de mindste",
    "description": "Kom til leg og hyg med andre børn og deres voksne på Viby Bibliotek, Cosmos.",
@@ -6454,22 +6422,6 @@
    "source": "www.roskildebib.dk",
    "lat": 55.548202,
    "lon": 12.024601
-  },
-  {
-   "id": "lib:f01787f4-e9e3-4071-a3e3-d622e329ed21",
-   "title": "Nytårskrea",
-   "description": "Send en raket ind i det nye år",
-   "url": "https://www.herningbib.dk/biblioteket-i-herning/arrangementer/aktiv-fritid/nytarskrea/2026-12-30",
-   "image": "https://www.herningbib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/Nyt%C3%A5rskrea-896x670.jpg?h=d4970467&itok=AOwHkbBc",
-   "start": "2026-12-30T09:30:00+01:00",
-   "end": "2026-12-30T17:30:00+01:00",
-   "all_day": false,
-   "venue": "Biblioteket i Herning",
-   "address": "Østergade 8, 7400 Herning",
-   "city": "herning",
-   "source": "www.herningbib.dk",
-   "lat": 56.135943,
-   "lon": 8.977131
   },
   {
    "id": "lib:6042c860-7372-462e-9860-2418182fd110",
@@ -9218,20 +9170,20 @@
    "lon": 12.614778
   },
   {
-   "id": "lib:d6862426-f6ac-4f29-ac3f-c55b283d224c",
-   "title": "Film for dagtilbud Espergærde",
-   "description": "Biblioteket åbner filmens magiske verden i en tryg ramme, hvor den fælles oplevelse giver mulighed for eftertænksomhed og samtale.",
-   "url": "https://helsbib.dk/espergaerde-bibliotek/arrangementer/faste-tilbud/film-dagtilbud-espergaerde/2027-02-23",
-   "image": "https://helsbib.dk/sites/default/files/styles/list_teaser_4_3/public/2024-08/20240914_film_mindste_kv_0.jpg?h=94cc6fea&itok=Cc2OE_r9",
+   "id": "lib:b5320a49-d0e7-4015-a37f-6a6b2d8e5f01",
+   "title": "Åbent hus med sundhedsplejerskerne",
+   "description": "Alle familier med småbørn er velkomne til åbent hus om tirsdagen.",
+   "url": "https://helsbib.dk/biblioteket-kulturvaerftet/arrangementer/faste-tilbud/abent-hus-med-sundhedsplejerskerne/2027-02-23",
+   "image": "https://helsbib.dk/sites/default/files/styles/list_teaser_4_3/public/2024-12/%C3%A5bent%20hus.jpg?h=d01a05a4&itok=HE_s5ffH",
    "start": "2027-02-23T10:00:00+01:00",
-   "end": "2027-02-23T10:30:00+01:00",
+   "end": "2027-02-23T12:00:00+01:00",
    "all_day": false,
-   "venue": "Espergærde Bibliotek",
-   "address": "Kløvermarken 12, 3060 Espergærde",
+   "venue": "Biblioteket Kulturværftet",
+   "address": "Allegade 2, 3000 Helsingør",
    "city": "helsingor",
    "source": "helsbib.dk",
-   "lat": 55.995133,
-   "lon": 12.546855
+   "lat": 56.037929,
+   "lon": 12.614778
   },
   {
    "id": "lib:5657790c-b304-4828-ae46-b651b660e927",
@@ -9250,20 +9202,20 @@
    "lon": 12.614778
   },
   {
-   "id": "lib:b5320a49-d0e7-4015-a37f-6a6b2d8e5f01",
-   "title": "Åbent hus med sundhedsplejerskerne",
-   "description": "Alle familier med småbørn er velkomne til åbent hus om tirsdagen.",
-   "url": "https://helsbib.dk/biblioteket-kulturvaerftet/arrangementer/faste-tilbud/abent-hus-med-sundhedsplejerskerne/2027-02-23",
-   "image": "https://helsbib.dk/sites/default/files/styles/list_teaser_4_3/public/2024-12/%C3%A5bent%20hus.jpg?h=d01a05a4&itok=HE_s5ffH",
+   "id": "lib:d6862426-f6ac-4f29-ac3f-c55b283d224c",
+   "title": "Film for dagtilbud Espergærde",
+   "description": "Biblioteket åbner filmens magiske verden i en tryg ramme, hvor den fælles oplevelse giver mulighed for eftertænksomhed og samtale.",
+   "url": "https://helsbib.dk/espergaerde-bibliotek/arrangementer/faste-tilbud/film-dagtilbud-espergaerde/2027-02-23",
+   "image": "https://helsbib.dk/sites/default/files/styles/list_teaser_4_3/public/2024-08/20240914_film_mindste_kv_0.jpg?h=94cc6fea&itok=Cc2OE_r9",
    "start": "2027-02-23T10:00:00+01:00",
-   "end": "2027-02-23T12:00:00+01:00",
+   "end": "2027-02-23T10:30:00+01:00",
    "all_day": false,
-   "venue": "Biblioteket Kulturværftet",
-   "address": "Allegade 2, 3000 Helsingør",
+   "venue": "Espergærde Bibliotek",
+   "address": "Kløvermarken 12, 3060 Espergærde",
    "city": "helsingor",
    "source": "helsbib.dk",
-   "lat": 56.037929,
-   "lon": 12.614778
+   "lat": 55.995133,
+   "lon": 12.546855
   },
   {
    "id": "lib:02ee7923-127a-4e8e-b430-3016d1c24087",
@@ -9491,22 +9443,6 @@
    "lon": 12.614778
   },
   {
-   "id": "lib:b7f4cfe2-1e97-4f3f-8597-41d3f0afcee8",
-   "title": "Film for dagtilbud Espergærde",
-   "description": "Biblioteket åbner filmens magiske verden i en tryg ramme, hvor den fælles oplevelse giver mulighed for eftertænksomhed og samtale.",
-   "url": "https://helsbib.dk/espergaerde-bibliotek/arrangementer/faste-tilbud/film-dagtilbud-espergaerde/2027-03-09",
-   "image": "https://helsbib.dk/sites/default/files/styles/list_teaser_4_3/public/2024-08/20240914_film_mindste_kv_0.jpg?h=94cc6fea&itok=Cc2OE_r9",
-   "start": "2027-03-09T10:00:00+01:00",
-   "end": "2027-03-09T10:30:00+01:00",
-   "all_day": false,
-   "venue": "Espergærde Bibliotek",
-   "address": "Kløvermarken 12, 3060 Espergærde",
-   "city": "helsingor",
-   "source": "helsbib.dk",
-   "lat": 55.995133,
-   "lon": 12.546855
-  },
-  {
    "id": "lib:73c9c63a-f829-4018-9962-501ba145a389",
    "title": "Åbent hus med sundhedsplejerskerne",
    "description": "Alle familier med småbørn er velkomne til åbent hus om tirsdagen.",
@@ -9521,6 +9457,22 @@
    "source": "helsbib.dk",
    "lat": 56.037929,
    "lon": 12.614778
+  },
+  {
+   "id": "lib:b7f4cfe2-1e97-4f3f-8597-41d3f0afcee8",
+   "title": "Film for dagtilbud Espergærde",
+   "description": "Biblioteket åbner filmens magiske verden i en tryg ramme, hvor den fælles oplevelse giver mulighed for eftertænksomhed og samtale.",
+   "url": "https://helsbib.dk/espergaerde-bibliotek/arrangementer/faste-tilbud/film-dagtilbud-espergaerde/2027-03-09",
+   "image": "https://helsbib.dk/sites/default/files/styles/list_teaser_4_3/public/2024-08/20240914_film_mindste_kv_0.jpg?h=94cc6fea&itok=Cc2OE_r9",
+   "start": "2027-03-09T10:00:00+01:00",
+   "end": "2027-03-09T10:30:00+01:00",
+   "all_day": false,
+   "venue": "Espergærde Bibliotek",
+   "address": "Kløvermarken 12, 3060 Espergærde",
+   "city": "helsingor",
+   "source": "helsbib.dk",
+   "lat": 55.995133,
+   "lon": 12.546855
   },
   {
    "id": "lib:f68cbcaf-31de-49a8-8143-c54726e76b9c",
@@ -10187,6 +10139,22 @@
    "lon": 12.297742
   },
   {
+   "id": "lib:7c6be24f-7297-4e63-bc5b-04e3bb8afffa",
+   "title": "Åbent hus",
+   "description": "Er du borger i Hillerød Kommune, kan du møde en sundhedsplejerske hver fredag kl. 10-12 i Kulturrummet ved børnebiblioteket.",
+   "url": "https://hilbib.dk/hillerod-bibliotek/aktiviteter/born-og-familier/abent-hus/2027-04-30",
+   "image": "https://hilbib.dk/sites/default/files/styles/list_teaser_4_3/public/2024-08/Barselscaf%C3%A9%20til%20hjemmeside.jpg?h=ef72ed19&itok=nYEOEFWv",
+   "start": "2027-04-30T10:00:00+02:00",
+   "end": "2027-04-30T12:00:00+02:00",
+   "all_day": false,
+   "venue": "Hillerød Bibliotek",
+   "address": "Christiansgade 1, 3400 Hillerød",
+   "city": "hillerod",
+   "source": "hilbib.dk",
+   "lat": 55.927741,
+   "lon": 12.297742
+  },
+  {
    "id": "lib:cc872e85-aad4-4ae2-b7d1-aa3aa79d820a",
    "title": "Tillykke med de 2 år",
    "description": "Vi hygger med sang, leg og en boggave.",
@@ -10344,6 +10312,23 @@
    "venue": "Svendborg Bibliotek",
    "address": "Svinget 1, 5700 Svendborg",
    "city": "svendborg",
+   "source": "svendborgbibliotek.dk",
+   "lat": 55.061646,
+   "lon": 10.602843
+  },
+  {
+   "id": "lib:30df3cec-3e7f-4490-b384-e5db6f1359d1",
+   "title": "Fællesspisning for børnefamilier",
+   "description": "Inden fællesspisningen kan I kigge forbi, når Tingcentralen bygger seje og sjove skralde monstre af \"skrald\".",
+   "url": "https://svendborgbibliotek.dk/svendborg-bibliotek/arrangementer/born/faellesspisning-bornefamilier",
+   "image": "https://svendborgbibliotek.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/skralde%20workshop%20kredit%20tingcentralen.jpg?h=67712426&itok=WC9lTdGq",
+   "start": "2027-04-29T17:00:00+02:00",
+   "end": "2027-04-29T18:00:00+02:00",
+   "all_day": false,
+   "venue": "Svendborg Bibliotek",
+   "address": "Svinget 1, 5700 Svendborg",
+   "city": "svendborg",
+   "price": 25.0,
    "source": "svendborgbibliotek.dk",
    "lat": 55.061646,
    "lon": 10.602843

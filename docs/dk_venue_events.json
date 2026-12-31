@@ -1,12 +1,12 @@
 {
  "source": "Venue calendars (SMK, Det Kgl. Bibliotek, Nationalmuseet, Statens Naturhistoriske Museum, Den Gamle By)",
- "imported": "2026-12-30T10:40:21.758610Z",
+ "imported": "2026-12-31T10:46:52.410936Z",
  "last_ok": {
-  "smk.dk": "2026-12-30",
-  "kb.dk": "2026-12-30",
-  "nationalmuseet.dk": "2026-12-30",
-  "snm.dk": "2026-12-30",
-  "dengamleby.dk": "2026-12-30"
+  "smk.dk": "2026-12-31",
+  "kb.dk": "2026-12-31",
+  "nationalmuseet.dk": "2026-12-31",
+  "snm.dk": "2026-12-31",
+  "dengamleby.dk": "2026-12-31"
  },
  "events": [
   {
@@ -174,70 +174,6 @@
    }
   },
   {
-   "id": "smk:76923:2026-12-30",
-   "title": "Nytår i Værkstedet",
-   "description": "Vi klipper, klistrer og maler!",
-   "url": "https://www.smk.dk/event/nytaar-i-vaerkstedet/",
-   "image": "https://www.smk.dk/wp-content/uploads/2026/11/smk_0059_A3_lille-1.jpg",
-   "start": "2026-12-30T10:00:00+01:00",
-   "end": "2026-12-30T16:00:00+01:00",
-   "all_day": false,
-   "venue": "SMK – Statens Museum for Kunst",
-   "address": "Sølvgade 48-50, 1307 København K",
-   "city": "copenhagen",
-   "source": "smk.dk",
-   "lat": 55.68877,
-   "lon": 12.57842
-  },
-  {
-   "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2026-12-30",
-   "title": "Nøglen til det ukendte",
-   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
-   "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
-   "start": "2026-12-30T10:00:00+01:00",
-   "end": "2026-12-30T17:00:00+01:00",
-   "all_day": false,
-   "venue": "Nationalmuseet",
-   "address": "Ny Vestergade 10, 1471 København K",
-   "city": "copenhagen",
-   "source": "nationalmuseet.dk",
-   "lat": 55.67467,
-   "lon": 12.57476,
-   "min_age": 8,
-   "max_age": 14,
-   "kids_free": true,
-   "photo": {
-    "url": "https://kytrann.github.io/kiddy-events/img/natmus.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:DO-udstilling-2008_DO-10789_original.jpg",
-    "license": "CC BY-SA 3.0",
-    "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
-   }
-  },
-  {
-   "id": "natmus:ced2272c-c06c-406b-96e4-31064b19b643:2026-12-30",
-   "title": "Mysterier og magi - hemmeligheder på museet",
-   "description": "Et mysteriespil for familien: find spor rundt på museet og opklar, hvem der har rodet i samlingerne. Ca. en time. Spillet koster 100 kr. i billetsalget. Fra ca. 8 år.",
-   "url": "https://nationalmuseet.dk/begivenheder/mysterier-og-magi-hemmeligheder-paa-museet",
-   "start": "2026-12-30T10:00:00+01:00",
-   "end": "2026-12-30T17:00:00+01:00",
-   "all_day": false,
-   "venue": "Nationalmuseet",
-   "address": "Ny Vestergade 10, 1471 København K",
-   "city": "copenhagen",
-   "source": "nationalmuseet.dk",
-   "lat": 55.67467,
-   "lon": 12.57476,
-   "min_age": 8,
-   "max_age": 14,
-   "price": 100,
-   "photo": {
-    "url": "https://kytrann.github.io/kiddy-events/img/natmus.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:DO-udstilling-2008_DO-10789_original.jpg",
-    "license": "CC BY-SA 3.0",
-    "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
-   }
-  },
-  {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-01",
    "title": "Nøglen til det ukendte",
    "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
@@ -310,22 +246,6 @@
    }
   },
   {
-   "id": "smk:77018:2027-01-03",
-   "title": "Vinter i Værkstedet",
-   "description": "Snefnug og stjerneskud!",
-   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
-   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
-   "start": "2027-01-03T10:00:00+01:00",
-   "end": "2027-01-03T16:00:00+01:00",
-   "all_day": false,
-   "venue": "SMK – Statens Museum for Kunst",
-   "address": "Sølvgade 48-50, 1307 København K",
-   "city": "copenhagen",
-   "source": "smk.dk",
-   "lat": 55.68877,
-   "lon": 12.57842
-  },
-  {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-03",
    "title": "Nøglen til det ukendte",
    "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
@@ -348,6 +268,22 @@
     "license": "CC BY-SA 3.0",
     "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
    }
+  },
+  {
+   "id": "smk:77018:2027-01-03",
+   "title": "Vinter i Værkstedet",
+   "description": "Snefnug og stjerneskud!",
+   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
+   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
+   "start": "2027-01-03T10:00:00+01:00",
+   "end": "2027-01-03T16:00:00+01:00",
+   "all_day": false,
+   "venue": "SMK – Statens Museum for Kunst",
+   "address": "Sølvgade 48-50, 1307 København K",
+   "city": "copenhagen",
+   "source": "smk.dk",
+   "lat": 55.68877,
+   "lon": 12.57842
   },
   {
    "id": "natmus:3ec4f78f-7f8c-4485-88fe-ec4ed119fa3a:2027-01-03",
@@ -486,6 +422,22 @@
    }
   },
   {
+   "id": "smk:77018:2027-01-09",
+   "title": "Vinter i Værkstedet",
+   "description": "Snefnug og stjerneskud!",
+   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
+   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
+   "start": "2027-01-09T10:00:00+01:00",
+   "end": "2027-01-09T16:00:00+01:00",
+   "all_day": false,
+   "venue": "SMK – Statens Museum for Kunst",
+   "address": "Sølvgade 48-50, 1307 København K",
+   "city": "copenhagen",
+   "source": "smk.dk",
+   "lat": 55.68877,
+   "lon": 12.57842
+  },
+  {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-09",
    "title": "Nøglen til det ukendte",
    "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
@@ -508,22 +460,6 @@
     "license": "CC BY-SA 3.0",
     "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
    }
-  },
-  {
-   "id": "smk:77018:2027-01-09",
-   "title": "Vinter i Værkstedet",
-   "description": "Snefnug og stjerneskud!",
-   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
-   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
-   "start": "2027-01-09T10:00:00+01:00",
-   "end": "2027-01-09T16:00:00+01:00",
-   "all_day": false,
-   "venue": "SMK – Statens Museum for Kunst",
-   "address": "Sølvgade 48-50, 1307 København K",
-   "city": "copenhagen",
-   "source": "smk.dk",
-   "lat": 55.68877,
-   "lon": 12.57842
   },
   {
    "id": "natmus:3ec4f78f-7f8c-4485-88fe-ec4ed119fa3a:2027-01-09",
@@ -566,28 +502,20 @@
    "lon": 12.57842
   },
   {
-   "id": "natmus:3ec4f78f-7f8c-4485-88fe-ec4ed119fa3a:2027-01-10",
-   "title": "Vølvens Magiske Rejse",
-   "description": "Familierundvisning om en pige fra vikingetiden, der bliver spåkvinde. En time, lørdag og søndag; book på forhånd. 50 kr. pr. barn med én gratis voksen. For børn på 5-11 år.",
-   "url": "https://nationalmuseet.dk/begivenheder/voelvens-magiske-rejse",
+   "id": "smk:77018:2027-01-10",
+   "title": "Vinter i Værkstedet",
+   "description": "Snefnug og stjerneskud!",
+   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
+   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
    "start": "2027-01-10T10:00:00+01:00",
-   "end": "2027-01-10T17:00:00+01:00",
+   "end": "2027-01-10T16:00:00+01:00",
    "all_day": false,
-   "venue": "Nationalmuseet",
-   "address": "Ny Vestergade 10, 1471 København K",
+   "venue": "SMK – Statens Museum for Kunst",
+   "address": "Sølvgade 48-50, 1307 København K",
    "city": "copenhagen",
-   "source": "nationalmuseet.dk",
-   "lat": 55.67467,
-   "lon": 12.57476,
-   "min_age": 5,
-   "max_age": 11,
-   "price": 50,
-   "photo": {
-    "url": "https://kytrann.github.io/kiddy-events/img/natmus.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:DO-udstilling-2008_DO-10789_original.jpg",
-    "license": "CC BY-SA 3.0",
-    "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
-   }
+   "source": "smk.dk",
+   "lat": 55.68877,
+   "lon": 12.57842
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-10",
@@ -614,20 +542,28 @@
    }
   },
   {
-   "id": "smk:77018:2027-01-10",
-   "title": "Vinter i Værkstedet",
-   "description": "Snefnug og stjerneskud!",
-   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
-   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
+   "id": "natmus:3ec4f78f-7f8c-4485-88fe-ec4ed119fa3a:2027-01-10",
+   "title": "Vølvens Magiske Rejse",
+   "description": "Familierundvisning om en pige fra vikingetiden, der bliver spåkvinde. En time, lørdag og søndag; book på forhånd. 50 kr. pr. barn med én gratis voksen. For børn på 5-11 år.",
+   "url": "https://nationalmuseet.dk/begivenheder/voelvens-magiske-rejse",
    "start": "2027-01-10T10:00:00+01:00",
-   "end": "2027-01-10T16:00:00+01:00",
+   "end": "2027-01-10T17:00:00+01:00",
    "all_day": false,
-   "venue": "SMK – Statens Museum for Kunst",
-   "address": "Sølvgade 48-50, 1307 København K",
+   "venue": "Nationalmuseet",
+   "address": "Ny Vestergade 10, 1471 København K",
    "city": "copenhagen",
-   "source": "smk.dk",
-   "lat": 55.68877,
-   "lon": 12.57842
+   "source": "nationalmuseet.dk",
+   "lat": 55.67467,
+   "lon": 12.57476,
+   "min_age": 5,
+   "max_age": 11,
+   "price": 50,
+   "photo": {
+    "url": "https://kytrann.github.io/kiddy-events/img/natmus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DO-udstilling-2008_DO-10789_original.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
+   }
   },
   {
    "id": "smk:77578:2027-01-10",
@@ -742,6 +678,22 @@
    }
   },
   {
+   "id": "smk:77018:2027-01-16",
+   "title": "Vinter i Værkstedet",
+   "description": "Snefnug og stjerneskud!",
+   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
+   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
+   "start": "2027-01-16T10:00:00+01:00",
+   "end": "2027-01-16T16:00:00+01:00",
+   "all_day": false,
+   "venue": "SMK – Statens Museum for Kunst",
+   "address": "Sølvgade 48-50, 1307 København K",
+   "city": "copenhagen",
+   "source": "smk.dk",
+   "lat": 55.68877,
+   "lon": 12.57842
+  },
+  {
    "id": "natmus:3ec4f78f-7f8c-4485-88fe-ec4ed119fa3a:2027-01-16",
    "title": "Vølvens Magiske Rejse",
    "description": "Familierundvisning om en pige fra vikingetiden, der bliver spåkvinde. En time, lørdag og søndag; book på forhånd. 50 kr. pr. barn med én gratis voksen. For børn på 5-11 år.",
@@ -764,22 +716,6 @@
     "license": "CC BY-SA 3.0",
     "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
    }
-  },
-  {
-   "id": "smk:77018:2027-01-16",
-   "title": "Vinter i Værkstedet",
-   "description": "Snefnug og stjerneskud!",
-   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
-   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
-   "start": "2027-01-16T10:00:00+01:00",
-   "end": "2027-01-16T16:00:00+01:00",
-   "all_day": false,
-   "venue": "SMK – Statens Museum for Kunst",
-   "address": "Sølvgade 48-50, 1307 København K",
-   "city": "copenhagen",
-   "source": "smk.dk",
-   "lat": 55.68877,
-   "lon": 12.57842
   },
   {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-16",
@@ -813,6 +749,22 @@
    "image": "https://www.smk.dk/wp-content/uploads/2026/08/BR-installation-Vi-tar-opvasken-2020-foto-Frida-Gregersen-1600x1067.jpg",
    "start": "2027-01-16T13:00:00+01:00",
    "end": "2027-01-16T13:30:00+01:00",
+   "all_day": false,
+   "venue": "SMK – Statens Museum for Kunst",
+   "address": "Sølvgade 48-50, 1307 København K",
+   "city": "copenhagen",
+   "source": "smk.dk",
+   "lat": 55.68877,
+   "lon": 12.57842
+  },
+  {
+   "id": "smk:77018:2027-01-17",
+   "title": "Vinter i Værkstedet",
+   "description": "Snefnug og stjerneskud!",
+   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
+   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
+   "start": "2027-01-17T10:00:00+01:00",
+   "end": "2027-01-17T16:00:00+01:00",
    "all_day": false,
    "venue": "SMK – Statens Museum for Kunst",
    "address": "Sølvgade 48-50, 1307 København K",
@@ -868,22 +820,6 @@
     "license": "CC BY-SA 3.0",
     "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
    }
-  },
-  {
-   "id": "smk:77018:2027-01-17",
-   "title": "Vinter i Værkstedet",
-   "description": "Snefnug og stjerneskud!",
-   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
-   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
-   "start": "2027-01-17T10:00:00+01:00",
-   "end": "2027-01-17T16:00:00+01:00",
-   "all_day": false,
-   "venue": "SMK – Statens Museum for Kunst",
-   "address": "Sølvgade 48-50, 1307 København K",
-   "city": "copenhagen",
-   "source": "smk.dk",
-   "lat": 55.68877,
-   "lon": 12.57842
   },
   {
    "id": "smk:77578:2027-01-17",
@@ -998,6 +934,30 @@
    }
   },
   {
+   "id": "natmus:3ec4f78f-7f8c-4485-88fe-ec4ed119fa3a:2027-01-23",
+   "title": "Vølvens Magiske Rejse",
+   "description": "Familierundvisning om en pige fra vikingetiden, der bliver spåkvinde. En time, lørdag og søndag; book på forhånd. 50 kr. pr. barn med én gratis voksen. For børn på 5-11 år.",
+   "url": "https://nationalmuseet.dk/begivenheder/voelvens-magiske-rejse",
+   "start": "2027-01-23T10:00:00+01:00",
+   "end": "2027-01-23T17:00:00+01:00",
+   "all_day": false,
+   "venue": "Nationalmuseet",
+   "address": "Ny Vestergade 10, 1471 København K",
+   "city": "copenhagen",
+   "source": "nationalmuseet.dk",
+   "lat": 55.67467,
+   "lon": 12.57476,
+   "min_age": 5,
+   "max_age": 11,
+   "price": 50,
+   "photo": {
+    "url": "https://kytrann.github.io/kiddy-events/img/natmus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DO-udstilling-2008_DO-10789_original.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
+   }
+  },
+  {
    "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-23",
    "title": "Nøglen til det ukendte",
    "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
@@ -1038,30 +998,6 @@
    "lon": 12.57842
   },
   {
-   "id": "natmus:3ec4f78f-7f8c-4485-88fe-ec4ed119fa3a:2027-01-23",
-   "title": "Vølvens Magiske Rejse",
-   "description": "Familierundvisning om en pige fra vikingetiden, der bliver spåkvinde. En time, lørdag og søndag; book på forhånd. 50 kr. pr. barn med én gratis voksen. For børn på 5-11 år.",
-   "url": "https://nationalmuseet.dk/begivenheder/voelvens-magiske-rejse",
-   "start": "2027-01-23T10:00:00+01:00",
-   "end": "2027-01-23T17:00:00+01:00",
-   "all_day": false,
-   "venue": "Nationalmuseet",
-   "address": "Ny Vestergade 10, 1471 København K",
-   "city": "copenhagen",
-   "source": "nationalmuseet.dk",
-   "lat": 55.67467,
-   "lon": 12.57476,
-   "min_age": 5,
-   "max_age": 11,
-   "price": 50,
-   "photo": {
-    "url": "https://kytrann.github.io/kiddy-events/img/natmus.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:DO-udstilling-2008_DO-10789_original.jpg",
-    "license": "CC BY-SA 3.0",
-    "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
-   }
-  },
-  {
    "id": "smk:77578:2027-01-23",
    "title": "Fyld kurven",
    "description": "Fællesskaber og mad",
@@ -1069,46 +1005,6 @@
    "image": "https://www.smk.dk/wp-content/uploads/2026/08/BR-installation-Vi-tar-opvasken-2020-foto-Frida-Gregersen-1600x1067.jpg",
    "start": "2027-01-23T13:00:00+01:00",
    "end": "2027-01-23T13:30:00+01:00",
-   "all_day": false,
-   "venue": "SMK – Statens Museum for Kunst",
-   "address": "Sølvgade 48-50, 1307 København K",
-   "city": "copenhagen",
-   "source": "smk.dk",
-   "lat": 55.68877,
-   "lon": 12.57842
-  },
-  {
-   "id": "kb:boernenes-bibliotek-lav-dit-eget-flyvespil",
-   "title": "Børnenes Bibliotek: Lav dit eget flyvespil",
-   "description": "Kreativt værksted i Børnenes Bibliotek på 2. sal i Den Sorte Diamant: lav dit eget flyvespil. Der er også børnebøger, spil og udklædning. Søndag kl. 10-16, gratis, for børn på 4-11 år og deres voksne.",
-   "url": "https://www.kb.dk/arrangementer/boernenes-bibliotek-lav-dit-eget-flyvespil",
-   "start": "2027-01-24T10:00:00+01:00",
-   "end": "2027-01-24T16:00:00+01:00",
-   "all_day": false,
-   "venue": "Det Kgl. Bibliotek, Den Sorte Diamant",
-   "address": "Søren Kierkegaards Plads 1, 1221 København K",
-   "city": "copenhagen",
-   "source": "kb.dk",
-   "lat": 55.67318,
-   "lon": 12.58244,
-   "min_age": 4,
-   "max_age": 11,
-   "price": 0,
-   "photo": {
-    "url": "https://kytrann.github.io/kiddy-events/img/kb-sorte-diamant.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Black_Diamond_Royal_Danish_Library_Copenhagen_Slotsholmen_2014_01.jpg",
-    "license": "CC BY 4.0",
-    "author": "Julian Herzog"
-   }
-  },
-  {
-   "id": "smk:77018:2027-01-24",
-   "title": "Vinter i Værkstedet",
-   "description": "Snefnug og stjerneskud!",
-   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
-   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
-   "start": "2027-01-24T10:00:00+01:00",
-   "end": "2027-01-24T16:00:00+01:00",
    "all_day": false,
    "venue": "SMK – Statens Museum for Kunst",
    "address": "Sølvgade 48-50, 1307 København K",
@@ -1139,6 +1035,46 @@
     "page": "https://commons.wikimedia.org/wiki/File:DO-udstilling-2008_DO-10789_original.jpg",
     "license": "CC BY-SA 3.0",
     "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
+   }
+  },
+  {
+   "id": "smk:77018:2027-01-24",
+   "title": "Vinter i Værkstedet",
+   "description": "Snefnug og stjerneskud!",
+   "url": "https://www.smk.dk/event/vinter-i-vaerkstedet/",
+   "image": "https://www.smk.dk/wp-content/uploads/2026/12/JHS_5260-1-1600x1065-1.jpg",
+   "start": "2027-01-24T10:00:00+01:00",
+   "end": "2027-01-24T16:00:00+01:00",
+   "all_day": false,
+   "venue": "SMK – Statens Museum for Kunst",
+   "address": "Sølvgade 48-50, 1307 København K",
+   "city": "copenhagen",
+   "source": "smk.dk",
+   "lat": 55.68877,
+   "lon": 12.57842
+  },
+  {
+   "id": "kb:boernenes-bibliotek-lav-dit-eget-flyvespil",
+   "title": "Børnenes Bibliotek: Lav dit eget flyvespil",
+   "description": "Kreativt værksted i Børnenes Bibliotek på 2. sal i Den Sorte Diamant: lav dit eget flyvespil. Der er også børnebøger, spil og udklædning. Søndag kl. 10-16, gratis, for børn på 4-11 år og deres voksne.",
+   "url": "https://www.kb.dk/arrangementer/boernenes-bibliotek-lav-dit-eget-flyvespil",
+   "start": "2027-01-24T10:00:00+01:00",
+   "end": "2027-01-24T16:00:00+01:00",
+   "all_day": false,
+   "venue": "Det Kgl. Bibliotek, Den Sorte Diamant",
+   "address": "Søren Kierkegaards Plads 1, 1221 København K",
+   "city": "copenhagen",
+   "source": "kb.dk",
+   "lat": 55.67318,
+   "lon": 12.58244,
+   "min_age": 4,
+   "max_age": 11,
+   "price": 0,
+   "photo": {
+    "url": "https://kytrann.github.io/kiddy-events/img/kb-sorte-diamant.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Black_Diamond_Royal_Danish_Library_Copenhagen_Slotsholmen_2014_01.jpg",
+    "license": "CC BY 4.0",
+    "author": "Julian Herzog"
    }
   },
   {
@@ -1380,6 +1316,54 @@
    "source": "smk.dk",
    "lat": 55.68877,
    "lon": 12.57842
+  },
+  {
+   "id": "natmus:446f6416-5d19-4383-adb8-f6b989ff7c29:2027-01-31",
+   "title": "Nøglen til det ukendte",
+   "description": "Et spil i udstillingen Ukendt Land: scan stationer med en nøgle, knæk gåder om en gammel ekspedition og sæt en ånd fri. Med i entréen; børn under 18 år går gratis ind. Fra ca. 8 år.",
+   "url": "https://nationalmuseet.dk/begivenheder/noeglen-til-det-ukendte",
+   "start": "2027-01-31T10:00:00+01:00",
+   "end": "2027-01-31T17:00:00+01:00",
+   "all_day": false,
+   "venue": "Nationalmuseet",
+   "address": "Ny Vestergade 10, 1471 København K",
+   "city": "copenhagen",
+   "source": "nationalmuseet.dk",
+   "lat": 55.67467,
+   "lon": 12.57476,
+   "min_age": 8,
+   "max_age": 14,
+   "kids_free": true,
+   "photo": {
+    "url": "https://kytrann.github.io/kiddy-events/img/natmus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DO-udstilling-2008_DO-10789_original.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
+   }
+  },
+  {
+   "id": "natmus:3ec4f78f-7f8c-4485-88fe-ec4ed119fa3a:2027-01-31",
+   "title": "Vølvens Magiske Rejse",
+   "description": "Familierundvisning om en pige fra vikingetiden, der bliver spåkvinde. En time, lørdag og søndag; book på forhånd. 50 kr. pr. barn med én gratis voksen. For børn på 5-11 år.",
+   "url": "https://nationalmuseet.dk/begivenheder/voelvens-magiske-rejse",
+   "start": "2027-01-31T10:00:00+01:00",
+   "end": "2027-01-31T17:00:00+01:00",
+   "all_day": false,
+   "venue": "Nationalmuseet",
+   "address": "Ny Vestergade 10, 1471 København K",
+   "city": "copenhagen",
+   "source": "nationalmuseet.dk",
+   "lat": 55.67467,
+   "lon": 12.57476,
+   "min_age": 5,
+   "max_age": 11,
+   "price": 50,
+   "photo": {
+    "url": "https://kytrann.github.io/kiddy-events/img/natmus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DO-udstilling-2008_DO-10789_original.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "John Lee/Arnold Mikkelsen, Nationalmuseet"
+   }
   },
   {
    "id": "smk:77018:2027-02-06",
