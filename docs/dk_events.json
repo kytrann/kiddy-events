@@ -1,6 +1,6 @@
 {
  "source": "Danish public libraries (DPL CMS event API)",
- "imported": "2027-01-01T10:58:07.250196Z",
+ "imported": "2027-01-02T10:16:13.681265Z",
  "events": [
   {
    "id": "lib:11cdc77f-847f-482d-a809-8cdf67839db7",
@@ -172,25 +172,6 @@
    "lon": 12.543715
   },
   {
-   "id": "lib:943bb790-8fd3-4c2f-aff4-9f7a003bb1f0",
-   "title": "Lørdagsrytmik 2-4 år",
-   "description": "Syng, dans og leg jer gennem en hyggelig lørdag med rytmik for børn på 2-4 år og deres voksne. I selskab med rytmikpædagog Daggrós får I en sanselig stund med musik, bevægelse og nærvær.",
-   "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lordagsrytmik-2-4-ar/2027-01-16",
-   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/L%C3%B8rdagsrytmik.%20Rytmik%202026.png?h=ae1281eb&itok=aWIx_uJo",
-   "start": "2027-01-16T10:30:00+01:00",
-   "end": "2027-01-16T11:30:00+01:00",
-   "all_day": false,
-   "venue": "Vesterbro Bibliotek og Kulturhus",
-   "address": "Lyrskovgade 4, 1758 København V",
-   "city": "copenhagen",
-   "min_age": 2,
-   "max_age": 5,
-   "price": 60.0,
-   "source": "bibliotek.kk.dk",
-   "lat": 55.667827,
-   "lon": 12.543715
-  },
-  {
    "id": "lib:9b22d53a-1594-4013-b5ee-dd414a197765",
    "title": "Workshop: Mal et monster m. Charlotte Pardi (4-8 år)",
    "description": "Kom og skab dit helt eget monster med illustrator Charlotte Pardi",
@@ -208,6 +189,25 @@
    "source": "bibliotek.kk.dk",
    "lat": 55.646783,
    "lon": 12.529608
+  },
+  {
+   "id": "lib:943bb790-8fd3-4c2f-aff4-9f7a003bb1f0",
+   "title": "Lørdagsrytmik 2-4 år",
+   "description": "Syng, dans og leg jer gennem en hyggelig lørdag med rytmik for børn på 2-4 år og deres voksne. I selskab med rytmikpædagog Daggrós får I en sanselig stund med musik, bevægelse og nærvær.",
+   "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lordagsrytmik-2-4-ar/2027-01-16",
+   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/L%C3%B8rdagsrytmik.%20Rytmik%202026.png?h=ae1281eb&itok=aWIx_uJo",
+   "start": "2027-01-16T10:30:00+01:00",
+   "end": "2027-01-16T11:30:00+01:00",
+   "all_day": false,
+   "venue": "Vesterbro Bibliotek og Kulturhus",
+   "address": "Lyrskovgade 4, 1758 København V",
+   "city": "copenhagen",
+   "min_age": 2,
+   "max_age": 5,
+   "price": 60.0,
+   "source": "bibliotek.kk.dk",
+   "lat": 55.667827,
+   "lon": 12.543715
   },
   {
    "id": "lib:56b20dc3-79e6-4818-9711-f4ffebaa2281",
@@ -647,25 +647,6 @@
    "lon": 12.543715
   },
   {
-   "id": "lib:849503bc-3f19-460e-b4f7-6bbe4e75be91",
-   "title": "Det meget, meget, MEGET farlige monster",
-   "description": "Workshop med illustrator Charlotte Pardi",
-   "url": "https://bibliotek.kk.dk/orestad-bibliotek/arrangementer/born-og-unge/det-meget-meget-meget-farlige-monster",
-   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/Det%20meget%20farlige%20monster%20Charlotte%20Pardi%20%281%29.png?h=ec041e41&itok=ylQEL5_F",
-   "start": "2027-01-30T11:00:00+01:00",
-   "end": "2027-01-30T12:00:00+01:00",
-   "all_day": false,
-   "venue": "Ørestad Bibliotek",
-   "address": "Arne Jacobsens Allé 19, 2300 København S",
-   "city": "copenhagen",
-   "min_age": 6,
-   "max_age": 9,
-   "price": 30.0,
-   "source": "bibliotek.kk.dk",
-   "lat": 55.631286,
-   "lon": 12.580964
-  },
-  {
    "id": "lib:da6560d1-66d4-4ce4-b1fa-17c14e5c6e1e",
    "title": "Radionauterne live - Det mindste og det største",
    "description": "Kom med når Radionauterne inviterer alle nysgerrige børn på opdagelsesrejse fra det mindste til det STØRSTE. For børn fra 4-8 år og deres voksne.",
@@ -701,6 +682,25 @@
    "source": "bibliotek.kk.dk",
    "lat": 55.680876,
    "lon": 12.573653
+  },
+  {
+   "id": "lib:849503bc-3f19-460e-b4f7-6bbe4e75be91",
+   "title": "Det meget, meget, MEGET farlige monster",
+   "description": "Workshop med illustrator Charlotte Pardi",
+   "url": "https://bibliotek.kk.dk/orestad-bibliotek/arrangementer/born-og-unge/det-meget-meget-meget-farlige-monster",
+   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/Det%20meget%20farlige%20monster%20Charlotte%20Pardi%20%281%29.png?h=ec041e41&itok=ylQEL5_F",
+   "start": "2027-01-30T11:00:00+01:00",
+   "end": "2027-01-30T12:00:00+01:00",
+   "all_day": false,
+   "venue": "Ørestad Bibliotek",
+   "address": "Arne Jacobsens Allé 19, 2300 København S",
+   "city": "copenhagen",
+   "min_age": 6,
+   "max_age": 9,
+   "price": 30.0,
+   "source": "bibliotek.kk.dk",
+   "lat": 55.631286,
+   "lon": 12.580964
   },
   {
    "id": "lib:f01676bb-4c67-4bad-8c76-3362f3d39745",
@@ -915,6 +915,23 @@
    "source": "bibliotek.kk.dk",
    "lat": 55.646783,
    "lon": 12.529608
+  },
+  {
+   "id": "lib:7fca0fdd-8f83-4fa1-b1df-7bae896d438e",
+   "title": "Det er min!",
+   "description": "Dukketeater i et forunderligt og eftertænksomt univers",
+   "url": "https://bibliotek.kk.dk/solvang-bibliotek/arrangementer/forestillinger-og-fortaellinger/det-er-min",
+   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2027-01/Det-er-min-foto-af-Daniel-B%C3%B8dker-S%C3%B8rensen.jpg?h=b8e7d481&itok=4SAZDNTD",
+   "start": "2027-02-06T11:00:00+01:00",
+   "end": "2027-02-06T11:30:00+01:00",
+   "all_day": false,
+   "venue": "Solvang Bibliotek",
+   "address": "Remisevej 14, 2300 København S",
+   "city": "copenhagen",
+   "price": 30.0,
+   "source": "bibliotek.kk.dk",
+   "lat": 55.648722,
+   "lon": 12.595484
   },
   {
    "id": "lib:f1160c1f-f7c1-4b51-bd96-dd70f58a2e0d",
@@ -1281,25 +1298,6 @@
    "lon": 12.543715
   },
   {
-   "id": "lib:aaf47231-cfef-4df4-a80e-301b986c7ecd",
-   "title": "Lørdagsrytmik 1½-3 år",
-   "description": "Kom og vær med til musikalsk legestue for børn mellem 1½ - 3 år med Lotte Tænner.",
-   "url": "https://bibliotek.kk.dk/sydhavnens-bibliotek/arrangementer/musik/lordagsrytmik-1-1/2-3-ar/2027-02-27",
-   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/L%C3%B8rdagsrytmikskabelon%20i%20tre%20formater.png?h=d1cb525d&itok=SB0axJVl",
-   "start": "2027-02-27T10:30:00+01:00",
-   "end": "2027-02-27T11:15:00+01:00",
-   "all_day": false,
-   "venue": "Sydhavnens Bibliotek",
-   "address": "Wagnersvej 19, 2450 København SV",
-   "city": "copenhagen",
-   "min_age": 0,
-   "max_age": 5,
-   "price": 50.0,
-   "source": "bibliotek.kk.dk",
-   "lat": 55.646783,
-   "lon": 12.529608
-  },
-  {
    "id": "lib:66c9b76f-69d9-4833-a1c3-44b7e6f69329",
    "title": "Lørdagsrytmik 2-4 år",
    "description": "Syng, dans og leg jer gennem en hyggelig lørdag med rytmik for børn på 2-4 år og deres voksne. I selskab med rytmikpædagog Daggrós får I en sanselig stund med musik, bevægelse og nærvær.",
@@ -1317,6 +1315,25 @@
    "source": "bibliotek.kk.dk",
    "lat": 55.667827,
    "lon": 12.543715
+  },
+  {
+   "id": "lib:aaf47231-cfef-4df4-a80e-301b986c7ecd",
+   "title": "Lørdagsrytmik 1½-3 år",
+   "description": "Kom og vær med til musikalsk legestue for børn mellem 1½ - 3 år med Lotte Tænner.",
+   "url": "https://bibliotek.kk.dk/sydhavnens-bibliotek/arrangementer/musik/lordagsrytmik-1-1/2-3-ar/2027-02-27",
+   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/L%C3%B8rdagsrytmikskabelon%20i%20tre%20formater.png?h=d1cb525d&itok=SB0axJVl",
+   "start": "2027-02-27T10:30:00+01:00",
+   "end": "2027-02-27T11:15:00+01:00",
+   "all_day": false,
+   "venue": "Sydhavnens Bibliotek",
+   "address": "Wagnersvej 19, 2450 København SV",
+   "city": "copenhagen",
+   "min_age": 0,
+   "max_age": 5,
+   "price": 50.0,
+   "source": "bibliotek.kk.dk",
+   "lat": 55.646783,
+   "lon": 12.529608
   },
   {
    "id": "lib:2f970366-863c-4293-8143-1e15a3712c08",
@@ -1382,25 +1399,6 @@
    "source": "bibliotek.kk.dk",
    "lat": 55.646783,
    "lon": 12.529608
-  },
-  {
-   "id": "lib:70fa2372-1ed1-4e51-b7bb-5f0672baa519",
-   "title": "Babyzone terapi med fokus på glade babymaver",
-   "description": "Hjælp din babys mave i balance med fokus på glade babymaver. (0-12 mdr.)",
-   "url": "https://bibliotek.kk.dk/kildevaeld-kulturcenter/arrangementer/vaerksteder-og-workshops/babyzone-terapi-med-fokus-pa-glade-3",
-   "image": "https://bibliotek.kk.dk/sites/default/files/styles/list_teaser_4_3/public/2026-12/August%20-%20s%C3%B8n%20af%20Liva%20Luck%2002.jpg?h=80ee4936&itok=Z2Oh29DZ",
-   "start": "2027-03-04T10:00:00+01:00",
-   "end": "2027-03-04T11:00:00+01:00",
-   "all_day": false,
-   "venue": "Kildevæld Kulturcenter",
-   "address": "Bellmansgade 3C, 2100 København Ø",
-   "city": "copenhagen",
-   "min_age": 0,
-   "max_age": 2,
-   "price": 65.0,
-   "source": "bibliotek.kk.dk",
-   "lat": 55.715583,
-   "lon": 12.568404
   },
   {
    "id": "lib:e71b8ffa-29d0-4f87-837c-be089ae66718",
@@ -5114,22 +5112,6 @@
    "image": "https://koldingbib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-01/abstract-psychedelic-papercut-background.jpg?h=57ae7550&itok=_kFosGkI",
    "start": "2027-01-02T10:00:00+01:00",
    "end": "2027-01-02T14:00:00+01:00",
-   "all_day": false,
-   "venue": "Kolding Bibliotek",
-   "address": "Slotssøvejen 4, 6000 Kolding",
-   "city": "kolding",
-   "source": "koldingbib.dk",
-   "lat": 55.491429,
-   "lon": 9.480164
-  },
-  {
-   "id": "lib:7ba9ce93-7d93-44c0-903b-eb212478c8b3",
-   "title": "Højtlæsning med Minigrå",
-   "description": "Den første lørdag i måneden er der højtlæsning for børn i alderen 3-7 år og deres familier.",
-   "url": "https://koldingbib.dk/kolding-bibliotek/arrangementer/born/hojtlaesning-med-minigra/2027-01-02",
-   "image": "https://koldingbib.dk/sites/default/files/styles/list_teaser_4_3/public/2026-05/fort%C3%A6llingmed%20minigr%C3%A5.jpg?h=cbe936fa&itok=YAFzRtKl",
-   "start": "2027-01-02T10:30:00+01:00",
-   "end": "2027-01-02T11:00:00+01:00",
    "all_day": false,
    "venue": "Kolding Bibliotek",
    "address": "Slotssøvejen 4, 6000 Kolding",
